@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T20:34:51.280Z",
+  "generatedAt": "2026-11-29T07:57:53.983Z",
   "source": {
     "registry": "https://registry.npmjs.org",
     "keyword": "dsh-plugin"
@@ -31,23 +31,6 @@
         "no-provenance",
         "new-package"
       ]
-    },
-    {
-      "id": "npm:@2jumpsina/dsh-context-guard",
-      "name": "dsh-context-guard",
-      "packageName": "@2jumpsina/dsh-context-guard",
-      "version": "0.7.7",
-      "description": "长会话越跑越贵：每轮重读全部上下文，压缩前那一刻的读数平台不留。它挂 ctx 角标，45% 起静默写交接草稿，60% 才提醒，压缩那刻记一行账，不调模型。 | Long sessions get expensive as every turn re-reads the context, and the pre-compaction reading is lost. A ctx badge, a silent handover draft from 45%, one banner at 60%, a led",
-      "category": "other",
-      "author": "dsh-context-guard contributors",
-      "homepage": "https://github.com/2JumpSinA/dsh-context-guard#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 526,
-      "integrity": "sha512-0S80R/uWy6av88KYbrJBHmpA8cGTX+m5j869IyQSDjWkXeAQ4RALxWQOU1Qp++0adJkzSHKKhVmWYUkj6H5Q8g==",
-      "publishedAt": "2026-10-25T02:08:42.829Z",
-      "riskFlags": []
     },
     {
       "id": "npm:@ace-zone/dsh-market",
@@ -166,6 +149,25 @@
       ]
     },
     {
+      "id": "npm:@agi-fans/dsh-tui",
+      "name": "dsh-tui",
+      "packageName": "@agi-fans/dsh-tui",
+      "version": "0.29.4",
+      "description": "Library-only Cordis plugin suite for DeepSeek Harness terminal presentation and interaction",
+      "category": "other",
+      "author": "GitHub Actions",
+      "homepage": "https://omdsh.agi.fans/",
+      "source": "npm",
+      "installable": false,
+      "license": "MIT",
+      "downloads": 642,
+      "integrity": "sha512-fJsFZTeMWoUTkd+be23SLfkcilsYT5omB2uOTnNT2oDrfwAvZKtHoZNWB6ccHENqADmOjkxaSmDuHP5QrHiTSw==",
+      "publishedAt": "2026-11-22T07:06:01.555Z",
+      "riskFlags": [
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:@agi-fans/oh-my-dsh",
       "name": "oh-my-dsh",
       "packageName": "@agi-fans/oh-my-dsh",
@@ -177,7 +179,7 @@
       "source": "npm",
       "installable": false,
       "license": "MIT",
-      "downloads": 927,
+      "downloads": 699,
       "integrity": "sha512-FFsLdLngU5VcncZZebjt2kvsQDZvFzHjJIieIU1Iahk21xxAj2Z8dTfhuxlS2clZrZiCd3khqNTqDWV41gIG9A==",
       "publishedAt": "2026-11-22T07:07:35.585Z",
       "riskFlags": [
@@ -196,7 +198,7 @@
       "source": "npm",
       "installable": true,
       "license": null,
-      "downloads": 213,
+      "downloads": 801,
       "integrity": "sha512-QkyyUTOzIr2vOit2X1EhQZ+ZBPEUjpVQaJpGbrHf+Y0D+ReqC7SmDPH2Abmhmr4zl9yBKzc8iqGZ+S8g1JRTRg==",
       "publishedAt": "2026-11-18T07:54:58.211Z",
       "riskFlags": [
@@ -217,7 +219,7 @@
       "source": "npm",
       "installable": true,
       "license": null,
-      "downloads": 376,
+      "downloads": 100,
       "integrity": "sha512-A7G7siqNMAelyogX5ns58wf4zoJxyQzgnuT+2qjSAecQF9kezd9zDfq/mVtg7hWrUXogN4LijHCI3vNrHweI5Q==",
       "publishedAt": "2026-11-17T23:48:22.590Z",
       "riskFlags": [
@@ -238,7 +240,7 @@
       "source": "npm",
       "installable": true,
       "license": null,
-      "downloads": 437,
+      "downloads": 702,
       "integrity": "sha512-wbznH3nFbFUZYB2wQ3M0h0D2FptKa/VyWtX3jjP9k7DK9moerkQHRAfnVMxG0S5VVEsDi3pcc6VujVxk4Gx4ew==",
       "publishedAt": "2026-11-07T10:15:10.126Z",
       "riskFlags": [
@@ -319,6 +321,25 @@
       "downloads": 427,
       "integrity": "sha512-Qeg7y8LbnF0PT1TqRduvd4XoOllIJZQVK786nZ6xqR/wefZk/3ouCghDfKxiQ2HGOTXZgPNp8wnvYIhAqaxNOw==",
       "publishedAt": "2026-11-13T08:47:13.600Z",
+      "riskFlags": [
+        "new-package"
+      ]
+    },
+    {
+      "id": "npm:@aiwayds/dsh-model-sync",
+      "name": "dsh-model-sync",
+      "packageName": "@aiwayds/dsh-model-sync",
+      "version": "0.15.0",
+      "description": "dsh plugin: sync pi.dev Builtin Providers and detach supported Official Sync vendors (OpenCode Go, Z.AI) into per-protocol Managed Custom Providers",
+      "category": "model",
+      "author": "fliu56",
+      "homepage": "https://github.com/fan56/dsh-model-sync",
+      "source": "npm",
+      "installable": true,
+      "license": "Apache-2.0",
+      "downloads": 849,
+      "integrity": "sha512-JLTWbxiyzpE89yK+7b5h/IVV8QA5fAV7C3H2kCEfqxSlsYTBGaua+DAXUjkFNO6BUj6cT7FbClHR6eDYou55KA==",
+      "publishedAt": "2026-11-29T07:44:14.133Z",
       "riskFlags": [
         "new-package"
       ]
@@ -518,7 +539,7 @@
       "id": "npm:@aryacode/dsh-plugin-arya-computer-use",
       "name": "arya-computer-use",
       "packageName": "@aryacode/dsh-plugin-arya-computer-use",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "description": "Computer use for DSH/AryaCode: agent-desktop UIA engine, agent-browser web lane, takeover UI with a ghost cursor",
       "category": "agent",
       "author": "AryaCode",
@@ -526,9 +547,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 963,
-      "integrity": "sha512-CxwogmI82YIYud0BFDzet3MnvnJ0UQmGhvL5TuDiw7lw3r1gXRQ2ukZUbyion4mhRUG5eCl0KFDg89gH44prhA==",
-      "publishedAt": "2026-11-28T03:07:36.807Z",
+      "downloads": 850,
+      "integrity": "sha512-RJ+gZCTvKaoT7Ki6Y+4937X2e/qISQc719ur0wH8ssk8W3J+L5llYoJVwh+tPpOYDsBPL7TSCFfklZG0pHQPeg==",
+      "publishedAt": "2026-11-29T06:43:31.692Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -764,7 +785,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 584,
+      "downloads": 187,
       "integrity": "sha512-jYpyOfz1vVNYZpTNL/BBydbtInr+ZkepTE8yhqwt1cNMf7NchhcOys3f/T/eQKd35rQOpj+qN7sOygYUF4WP4A==",
       "publishedAt": "2026-11-15T06:38:51.865Z",
       "riskFlags": [
@@ -816,7 +837,7 @@
       "id": "npm:@chaiyahang/dsh-scratchpad",
       "name": "dsh-scratchpad",
       "packageName": "@chaiyahang/dsh-scratchpad",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "description": "Scratchpad panel for DeepSeek Harness: tagged notes, image and file attachments, Markdown preview with clickable tasks, send-to-chat with real attachments, a wake-up shortcut, JSON export/import, and Agent tools over Host-side storage.",
       "category": "agent",
       "author": "chaiyahang",
@@ -824,9 +845,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1174,
-      "integrity": "sha512-+9ldFM/hD6AgKGYv8NEdgNxQ0hDY1jvf66ImAmkkKPkKa4XpkbFwXgkjVeIm/tTSJIW3aBLM754NPj2ZUjKNgw==",
-      "publishedAt": "2026-11-28T07:32:43.422Z",
+      "downloads": 1040,
+      "integrity": "sha512-X+uhDwQPt/CUY4JJ3cJn+T601wroOQieDj+Ak6E3X3GAowXWOiqGUemqtmn/GyBC+aIiy8HlwPOyDxcVKBTn9Q==",
+      "publishedAt": "2026-11-29T06:45:32.371Z",
       "riskFlags": [
         "new-package"
       ]
@@ -1367,7 +1388,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 2941,
+      "downloads": 3090,
       "integrity": "sha512-Xy+jhfbgjBuXvt7BgHNyd0tjzCAW74+1GL9OP9bBHbZJ1Fy49jSlo4ZB696WdxDUjUiBU/goCmNRdwAatE0pQQ==",
       "publishedAt": "2026-10-18T04:53:23.705Z",
       "riskFlags": [
@@ -2096,7 +2117,7 @@
       "id": "npm:@dsh-teamwork/dsh-teamwork",
       "name": "dsh-teamwork",
       "packageName": "@dsh-teamwork/dsh-teamwork",
-      "version": "0.25.0",
+      "version": "0.25.1",
       "description": "Shared team models, agent presets, and approved plugins for DeepSeek Harness",
       "category": "agent",
       "author": "GitHub Actions",
@@ -2104,9 +2125,9 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 3870,
-      "integrity": "sha512-XF3jiVdvxczrVY6JGGQ91RIFm95DhFSQ2JklkTqHqX1KHwKBYf4U9N7TF+4oi/j3S4G6zE81xggqJrN4YahqDw==",
-      "publishedAt": "2026-11-28T00:46:21.415Z",
+      "downloads": 3084,
+      "integrity": "sha512-FNFJbjp7Rt+0yz8ETtpH2VZ9TYYVEbXW62xw9PNBRARbmNMb0EL3r6SsY/qtZ0XQoVvojGwM+FFWP7H1r9l80w==",
+      "publishedAt": "2026-11-29T06:53:48.551Z",
       "riskFlags": [
         "new-package"
       ]
@@ -2154,7 +2175,7 @@
       "id": "npm:@ebony-vinyl/dsh-our-free-model",
       "name": "dsh-our-free-model",
       "packageName": "@ebony-vinyl/dsh-our-free-model",
-      "version": "2.8.5",
+      "version": "2.9.2",
       "description": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 LobsterAI、Qoder、TRAE、Cline、Loomy、Raccoon、MiniMax、ZCode、Gemini 十个账号渠道（原有匿名免费通道保留）（登录、账号池、积分领取、本地 OpenAI 网关与局域网转发、数据看板与运行日志），六页毛玻璃界面统一呈现。",
       "category": "model",
       "author": "ebony-vinyl",
@@ -2162,9 +2183,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 12392,
-      "integrity": "sha512-59uIwahPA2uIBs73MCjBmu/Y01gDQhyediqGsrhrIgJGLQnuZFNiXmKO5utv+l80uNCMrDKEOArz2+tzvljtCg==",
-      "publishedAt": "2026-11-15T03:48:48.151Z",
+      "downloads": 12752,
+      "integrity": "sha512-mw7Gy65Mg3DQt+ejIHQjEZWEb04LQkykg+RNCX+gTQvresbxl4Ko5f5163coBn8KoZovSDSgiLwOUJRidIuSeg==",
+      "publishedAt": "2026-11-29T01:23:21.645Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -2174,7 +2195,7 @@
       "id": "npm:@eddyskywalker/dsh-chatgpt-subscription",
       "name": "dsh-chatgpt-subscription",
       "packageName": "@eddyskywalker/dsh-chatgpt-subscription",
-      "version": "0.92.0",
+      "version": "0.94.0",
       "description": "Multi-provider subscription hub and agent runtime enhancements for DeepSeek Harness (DSH).",
       "category": "agent",
       "author": "eddyskywalker",
@@ -2182,9 +2203,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 6672,
-      "integrity": "sha512-3lzM1N8u3hDp5YYkJDAgj1tO9bMGmu+uZrVbOuZMn8m0Nsis6yrbL1QrHiz+zbW6Dj4AoEbNFmKoNh7p3jHvLA==",
-      "publishedAt": "2026-11-28T17:44:33.390Z",
+      "downloads": 7228,
+      "integrity": "sha512-MJ90CDT8QVL6+o5FxSPKotW62TB9Zp2TZgb/836/HbLczmbEBFQ1fzYriJhLe9W/bd0p+yaqPr6PZu0xOSHgBg==",
+      "publishedAt": "2026-11-29T07:54:41.698Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -3403,7 +3424,7 @@
       "id": "npm:@idoall/dsh-notify",
       "name": "dsh-notify",
       "packageName": "@idoall/dsh-notify",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "description": "DSH web plugin: in-page task notifications for DeepSeek Harness — enhanced or soft status toasts, a collapsible stack in the conversation top-left corner, answer buttons, background-tab attention, and a WebAudio cue that also plays while the page is hidde",
       "category": "other",
       "author": "GitHub Actions",
@@ -3412,8 +3433,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 1402,
-      "integrity": "sha512-2BNB2SIMdigTARdsaDwMDR4G9en+rDuhf6JIFag5L63+84gRRsBcYy6mJI2tttyIbdPL/truGndvgp0NZQEh/A==",
-      "publishedAt": "2026-11-28T16:09:52.929Z",
+      "integrity": "sha512-BP/9tdAkMpIM/IFhZyQ9n92Ueff2I9GmdLXdg/cZxapRLjG7rLL6Ghg8dXMVI88LWtfeVhlxhoY95mQLCmEwqg==",
+      "publishedAt": "2026-11-29T03:09:05.259Z",
       "riskFlags": [
         "new-package"
       ]
@@ -3422,7 +3443,7 @@
       "id": "npm:@idoall/dsh-session-colors",
       "name": "dsh-session-colors",
       "packageName": "@idoall/dsh-session-colors",
-      "version": "0.1.20",
+      "version": "0.1.21",
       "description": "DSH web plugin: give any Session a colour mark, shown as a chip in the sidebar and picked from the conversation header. Marks are stored on the Host, so a colour chosen on one device is visible on every other one — including over LAN and tunnels.",
       "category": "ui",
       "author": "GitHub Actions",
@@ -3430,9 +3451,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 797,
-      "integrity": "sha512-dKJ2e/2eVlqfxHV/KKZP9cc67mjyWLdqBHlQZkTFNxCEuImGt9XPCm28LC0vPtySpwZuUJBRdnFwSE3YrDsQTg==",
-      "publishedAt": "2026-11-23T12:19:49.879Z",
+      "downloads": 841,
+      "integrity": "sha512-eyLbXptpUElIWTfXcnaLywZPC7SG7MUYb8oP4dEFP4es3K3rrx833930oC1j0FUngAsXEX7BE8DLHsTmh7+Gbg==",
+      "publishedAt": "2026-11-29T03:24:37.568Z",
       "riskFlags": [
         "new-package"
       ]
@@ -3558,7 +3579,7 @@
       "id": "npm:@jayyuen66/dsh-scrapling",
       "name": "dsh-scrapling",
       "packageName": "@jayyuen66/dsh-scrapling",
-      "version": "0.1.17",
+      "version": "0.2.0",
       "description": "Scrapling 网页抓取插件（dsh）：静态/浏览器抓取 + CSS/XPath 结构化抽取 + 选择器自愈 + capture_xhr 与会话网络历史 + 登录态存取 + Spider 爬虫，由常驻 Python 进程驱动。",
       "category": "other",
       "author": "JayYuen",
@@ -3566,9 +3587,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 900,
-      "integrity": "sha512-/ibeTbWx2t/fmSoPMqDsMdCoQ4J1tpSjxDSYKjkGWayT0bUcuAWvi5oG7QHl6O/eLbGmukwQug2f0i/pD31nKw==",
-      "publishedAt": "2026-11-24T15:19:48.933Z",
+      "downloads": 1030,
+      "integrity": "sha512-Hi/9fc0SMTeMU44KhKwIOHu1qX2hikcjpUbjLcLNTe2uOVxy4vwRCaqxZmpUZ4e8FDMCDA6NwXnwwuL4dLPsaA==",
+      "publishedAt": "2026-11-29T07:01:20.340Z",
       "riskFlags": [
         "new-package"
       ]
@@ -3694,19 +3715,18 @@
       "id": "npm:@kadaliao/dsh-bots",
       "name": "dsh-bots",
       "packageName": "@kadaliao/dsh-bots",
-      "version": "0.20.2",
+      "version": "0.21.0",
       "description": "Grok-style bots for DeepSeek Harness: create bots with their own avatar, persona, model, skills, apps, scheduled tasks and memory; they message each other, a dispatcher bot hands out the work through each team's lead, a board shows every request as a card",
       "category": "agent",
-      "author": "kadaliao",
+      "author": "GitHub Actions",
       "homepage": "https://github.com/kadaliao/dsh-bots#readme",
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 3056,
-      "integrity": "sha512-gvtwaUIMvooZdtRbB84ZoJkXP0kjpyJjvD19Ed8uFcBaHGAgahXMiv8c6b8VYfU7zshO9Y9pK+XoI0Y/134Zmw==",
-      "publishedAt": "2026-11-27T15:16:42.319Z",
+      "downloads": 3456,
+      "integrity": "sha512-HmlUDqNzhhxcwG50yEi9fP2l+pgtPoFOV21ar4/ZyfplpteNRbP9F7IjV11TCNiVSPLat+H7oxAg376sFwiH1g==",
+      "publishedAt": "2026-11-29T04:51:32.533Z",
       "riskFlags": [
-        "no-provenance",
         "new-package"
       ]
     },
@@ -3813,7 +3833,7 @@
       "id": "npm:@kenz1117/dsh-ui-usage-billing",
       "name": "dsh-ui-usage-billing",
       "packageName": "@kenz1117/dsh-ui-usage-billing",
-      "version": "1.8.11",
+      "version": "1.8.12",
       "description": "Usage billing dashboard for DeepSeek Harness: sidebar cost metrics plus a full dashboard modal, priced from a current multi-provider catalog with real usage aggregated from session logs.",
       "category": "ui",
       "author": "kenz1117",
@@ -3822,8 +3842,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 2703,
-      "integrity": "sha512-9W+56bREJ9dcoUJawVammAk9tdheuOfJWaXxIF/jQk+la+SgvdRwTaVvGRn/fjJ7K3IJcCd3YFcjmWzPcmeBvw==",
-      "publishedAt": "2026-11-28T14:04:09.358Z",
+      "integrity": "sha512-PMYv048lp5qPtj2gkRXy6qhoU8Z+gYiZLRvp0Or0CBxVh/0Gqcaa07nI2AUBeKP9zxpP9WBIPdAJN8O655XViQ==",
+      "publishedAt": "2026-11-29T00:51:05.077Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -3852,7 +3872,7 @@
       "id": "npm:@kingsoftcloud/agentkit-studio",
       "name": "agentkit-studio",
       "packageName": "@kingsoftcloud/agentkit-studio",
-      "version": "0.0.25",
+      "version": "0.0.26",
       "description": "AgentKit Studio product plugin with an independent TypeScript provider for the official DSH host.",
       "category": "agent",
       "author": "GitHub Actions",
@@ -3860,9 +3880,9 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 1306,
-      "integrity": "sha512-j30Oxv2+Du03/st74VXM1TQh4RHxXHH11W9J2fpAoGtzCuPr1VTNTa2MfLB8C1OQ6/zzTywICX2RP/1kRbQVwA==",
-      "publishedAt": "2026-11-27T01:20:37.881Z",
+      "downloads": 1309,
+      "integrity": "sha512-GT+Vn/lU3eCf4PfzijCr/uXXXa3de+cbeiym2QMUxMm9t/j+pmjWjqTItyTGMvaXIvop38mw02DOxzVNFayBAQ==",
+      "publishedAt": "2026-11-29T06:37:33.776Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -4140,17 +4160,17 @@
       "id": "npm:@leiyi-works/dsh-cloud-sync",
       "name": "dsh-cloud-sync",
       "packageName": "@leiyi-works/dsh-cloud-sync",
-      "version": "0.15.15",
-      "description": "云端同步 0.15.15：手动点「立即同步」成功且没有 deferred 文件时，顺手清掉“一轮结束待同步”标记——静默期到点不会再空跑一次事件同步；有 deferred 时保留标记交给补传链继续追。0.15.14：修复恢复/回滚后把“从备份恢复出来的旧归档状态”误记成用户新归档（会让机队把已取消归档的会话又归档回去）：①归档捕获保护窗口对 archive/unarchive 两个方向都生效；②恢复 workspace.json 后自动给捕获加 2 分钟保护期；③窗口内看到的归档状态先延迟记录（2 分钟内",
+      "version": "0.15.17",
+      "description": "云端同步 0.15.17：① 插件记录结构加固——升级插件时不再覆盖 add/remove 记录（保留 presence，版本时间记 versionAt），修复「全机队都升级过之后该插件失去 presence、后续版本升级不再传播」；② 自动修复旧记录：本机已装插件若记录里没有 add/remove 依据，补一条 add@0 种子（别的机器更新的 remove 仍能压过它）；③ 恢复/挂载改为「墓碑优先」——有删除记录的会话不再被自动挂回工作区/布局，恢复时只有云端正文明显变长（>10% 且多 1KB）才",
       "category": "integration",
       "author": "leiyi-works",
       "homepage": "https://www.npmjs.com/package/@leiyi-works/dsh-cloud-sync",
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 15020,
-      "integrity": "sha512-si1D6xkBjGa9uL094CFRNWiF86HM93KbQxLkdS1999Z9O8b6X4W32UreZRT3T5WcQYKw7Y+jN9B8ZD+kbHiW5Q==",
-      "publishedAt": "2026-11-28T13:39:22.983Z",
+      "downloads": 10261,
+      "integrity": "sha512-wC/Cu14CsUiqiab5wXXwlBv1vU9++dVrHU3dW2kmKMlFEuuPmZ8IcFdR40B4vrgHACHLZQhkp3zM12JWMVszlA==",
+      "publishedAt": "2026-11-29T04:09:54.333Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -4188,7 +4208,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 7294,
+      "downloads": 1040,
       "integrity": "sha512-7lOvCsuLjMPYrJ3SHHFmMuqORI1B/FTH0jizBPtonxVnwu8/gB709mk20jJ6r2IEEcr1sVcq7aez9NSW1POewg==",
       "publishedAt": "2026-11-21T06:25:54.530Z",
       "riskFlags": [
@@ -4228,7 +4248,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 5258,
+      "downloads": 6557,
       "integrity": "sha512-Hn0gWQAVkRUTzuKoaVx4e6tV697tnArc4GqpXpbE30UXA9guEDCbdmx3+RzMlkVhjsaPVmFh5DHwDAX886jJpQ==",
       "publishedAt": "2026-11-27T08:49:02.918Z",
       "riskFlags": [
@@ -4378,17 +4398,17 @@
       "id": "npm:@lingda-ai/dsh-plugin-ledger",
       "name": "ledger",
       "packageName": "@lingda-ai/dsh-plugin-ledger",
-      "version": "0.1.19",
-      "description": "DSH 插件搜索入口：运行时账本（成本/用量观测）。自包含单包，不依赖其他 npm 包，便于从镜像源安装。",
+      "version": "0.1.20",
+      "description": "DSH 插件：运行时账本（成本/用量观测）。右栏面板按会话显示 token、费用与缓存命中率，带预算守卫，并向模型注册 ledger_query 工具。自包含单包，零运行时依赖，便于从任意镜像源安装。",
       "category": "other",
-      "author": "lingda-ai",
+      "author": "LingDaAi",
       "homepage": "https://gitee.com/linzhengtong/dsh-plugin-ledger#readme",
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
       "downloads": 1279,
-      "integrity": "sha512-DWvXpu9y73E7YqkLk63QC486Y5IN9HwJmlnullhW49U7Xy0yleL3i0AkdSYjY8mc5O56R6cU4rcOkDgyJ8U7ZA==",
-      "publishedAt": "2026-11-28T15:29:57.425Z",
+      "integrity": "sha512-syGxfeZBALsPXooVAo6Oo9hgzv+g/OsD9DWbVkufykiolhGBBu7Bw4UrGLD5hW7oHWuWdZkr0II2L8DNKSpDxA==",
+      "publishedAt": "2026-11-29T01:58:08.230Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -4426,7 +4446,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 18540,
+      "downloads": 18685,
       "integrity": "sha512-kth6FVSFLXsgvNJIZQed38T2EucJrLfqojjnydT4++HMN3gaME6WMjFVkPFBR9C9TOCvQuCZuHXUmYYvVYafCg==",
       "publishedAt": "2026-11-25T18:50:26.249Z",
       "riskFlags": [
@@ -4543,8 +4563,7 @@
       "integrity": "sha512-TsCubzcFU8yKJvW162rLGXjQm/wSXCREcg4U0WmfmCMtC1fJEP9q2xkk7HX7TeHzljb2tHdXNlBON1xDnQ+ENg==",
       "publishedAt": "2026-10-30T01:06:29.051Z",
       "riskFlags": [
-        "no-provenance",
-        "new-package"
+        "no-provenance"
       ]
     },
     {
@@ -4670,7 +4689,7 @@
       "id": "npm:@marsken/dsh-studio",
       "name": "dsh-studio",
       "packageName": "@marsken/dsh-studio",
-      "version": "0.19.2",
+      "version": "0.19.3",
       "description": "DSH Studio: role-based multi-agent workspace (product / architect / developer / QA) with a live work board, GitLab + Feishu connection settings, all configurable from the web GUI.",
       "category": "agent",
       "author": "marsken",
@@ -4678,9 +4697,9 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 22688,
-      "integrity": "sha512-gBV/Ex7tH+OkNZ1F9ekNU19QXbJ0dI1Vo1WEYgxTwkzODTjCLJCQwdjlAA7YS/qHjpxIZBtAUmiEH4KvjH/v6w==",
-      "publishedAt": "2026-11-28T01:45:46.547Z",
+      "downloads": 17902,
+      "integrity": "sha512-scY4/4PLDesmMLkPerS6UChvnzM6F5z52ztFsRpS3YQxcr+ppTbZmD2bS1J4hErcgN7Wlw3WXfaohXcYDQ+Rrw==",
+      "publishedAt": "2026-11-29T04:16:32.454Z",
       "riskFlags": [
         "new-package"
       ]
@@ -4814,7 +4833,7 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 20493,
+      "downloads": 18730,
       "integrity": "sha512-aGJzTJ2W6iPUat6LD4sPzvq+eU86v6YW8TeT9h2IgsnPDUDXxotZxk993OUB8rGXBfsYVkJhjp6ZA6+iHlPw8g==",
       "publishedAt": "2026-11-25T01:34:35.577Z",
       "riskFlags": [
@@ -4833,7 +4852,7 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 23644,
+      "downloads": 22072,
       "integrity": "sha512-rDXjqPUOQ4oJpoekNw+pQK0c3BQFwo575ZoXwNYSuF0wh+l25v8ZbKKn+nDEcgcyw5QIgJxmBhkeqckD1nZwfQ==",
       "publishedAt": "2026-11-24T11:36:29.930Z",
       "riskFlags": [
@@ -5202,7 +5221,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 11923,
+      "downloads": 11252,
       "integrity": "sha512-YO6OQJ6CVfkT6eFLBxNE1tWALuaISb/nfP/jGZHihl28R2ob4qg0np14QiqLWijpQB3P063vwrJyik1TPu8XZw==",
       "publishedAt": "2026-11-18T17:49:41.108Z",
       "riskFlags": [
@@ -5479,25 +5498,6 @@
       ]
     },
     {
-      "id": "npm:@polunzh/dsh-pin",
-      "name": "dsh-pin",
-      "packageName": "@polunzh/dsh-pin",
-      "version": "1.5.4",
-      "description": "Move the whole sidebar plugin list above workspaces with a collapsible header, optionally into a column beside the workspaces; drag plugin and workspace rows to reorder, and pin either to the top. 把侧栏整份插件列表移到工作区上方并支持折叠，可切换成工作区左侧的并排列；插件行和工作区行都能拖动排序，也能一键置顶。",
-      "category": "ui",
-      "author": "polunzh",
-      "homepage": "https://github.com/polunzh/dsh-pin#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 748,
-      "integrity": "sha512-L7ap4X6XFJrISDi7U48ANADcTZUtCV4cvbgH1gKJiq52GpuE6ljab6UEgh2I5oq5w9Pdv/5l1RfSmwaOS4Pq3Q==",
-      "publishedAt": "2026-11-27T14:57:42.259Z",
-      "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
       "id": "npm:@polunzh/dsh-task-notifier",
       "name": "dsh-task-notifier",
       "packageName": "@polunzh/dsh-task-notifier",
@@ -5592,6 +5592,25 @@
       ]
     },
     {
+      "id": "npm:@qianhaoq/dsh-dota2ai",
+      "name": "dsh-dota2ai",
+      "packageName": "@qianhaoq/dsh-dota2ai",
+      "version": "0.2.45",
+      "description": "dota2.ai for DSH: standalone replay review page, DSH host-model agent, coach tools and skill",
+      "category": "agent",
+      "author": "Hao Qian",
+      "homepage": "https://dota2.ai",
+      "source": "npm",
+      "installable": true,
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "downloads": 6269,
+      "integrity": "sha512-Yi+2jhUD+6cw0o69AlNqIxnWQ0nu2zg0+G9hka6G/DEhmTK0QNtZF+EtSwSNlcLK5wrAz6Wl+z22bcuAinaRYA==",
+      "publishedAt": "2026-11-29T07:39:56.803Z",
+      "riskFlags": [
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:@ququ-jiaxk/dsh-plugin-center",
       "name": "center",
       "packageName": "@ququ-jiaxk/dsh-plugin-center",
@@ -5674,7 +5693,7 @@
       "id": "npm:@restregular/dsh-memory",
       "name": "dsh-memory",
       "packageName": "@restregular/dsh-memory",
-      "version": "0.51.3",
+      "version": "0.53.0",
       "description": "DeepSeek Harness 记忆系统(单包单入口):JSONL 存储 + 本地向量检索(BGE-M3)+ 五个模型工具 + 自动召回注入 + 管理面板。",
       "category": "tool",
       "author": "restregular",
@@ -5682,9 +5701,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 5372,
-      "integrity": "sha512-AngWkEJ5vnKBk2vbuOGXcV0ZjBfN2ZEPoPWhnuVoxWiibUAsHQhvOXhdJm9u++K0lcb3r5zzU7XNhPZP/W6IIw==",
-      "publishedAt": "2026-11-24T22:41:51.723Z",
+      "downloads": 4064,
+      "integrity": "sha512-H/HxJq560hMdZrmO+k8F5zt01lESLXaWHG378tMSHlQActTEDwhvgSVCABbPda3GHoRZMbmlXvDJEsq3vZDUig==",
+      "publishedAt": "2026-11-28T23:21:06.909Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -5725,6 +5744,26 @@
       "downloads": 3946,
       "integrity": "sha512-o82AZjuXPIxxo/iSxu5PeUeFBqK+0xs/fd2brIV/nrTIAlRiEDl7OvgzwgJse61L3Tzo/AFacIY2pWJvF1e60g==",
       "publishedAt": "2026-11-27T15:07:16.444Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
+      "id": "npm:@restregular/dsh-team-hub",
+      "name": "dsh-team-hub",
+      "packageName": "@restregular/dsh-team-hub",
+      "version": "0.9.5",
+      "description": "DSH 团队中枢：画布式 Agent 协作看板，支持跨会话派发任务、消息传递与权限边界管理。",
+      "category": "agent",
+      "author": "restregular",
+      "homepage": "https://github.com/RestRegular/dsh-team-hub#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 5223,
+      "integrity": "sha512-7gV8MSH6uIayQ8C7oguANoPFL9k4OBbUk3oY92cxPSms7obFYxewcsbAnFNDSslnlE181KfsTRXhQUy4T13UrQ==",
+      "publishedAt": "2026-11-29T06:28:59.227Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -5910,7 +5949,7 @@
       "id": "npm:@shiqyka/dsh-ssh-workspace",
       "name": "dsh-ssh-workspace",
       "packageName": "@shiqyka/dsh-ssh-workspace",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "description": "Remote SSH workspaces for DSH: mount a directory on an SSH host as a DSH workspace with browser UI sidebar panel",
       "category": "ui",
       "author": "siqyka",
@@ -5918,9 +5957,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 900,
-      "integrity": "sha512-zhMpZmtCiVKB4Jzh5s6XIUv6EqLqKv1wY5DBxaNvYell72Osnfp+kfFmHw9V9LsUbqLPWm9ESA1rEXweASVb4g==",
-      "publishedAt": "2026-11-24T14:20:33.480Z",
+      "downloads": 722,
+      "integrity": "sha512-PVitgd5kcZylX6cTUouLz4j2VgeYvFuyKodSLcCnnnGILFp/NWeS2IUUtk+9BYn+mmRixSycyOdHB15FjkJVHA==",
+      "publishedAt": "2026-11-29T06:42:52.049Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -6122,7 +6161,7 @@
       "id": "npm:@stardustlc/dsh-suite",
       "name": "dsh-suite",
       "packageName": "@stardustlc/dsh-suite",
-      "version": "0.15.4",
+      "version": "0.15.5",
       "description": "DeepSeek Harness 插件组合包：一次安装 18 个独立插件（含 10 个原生工作台，9 大工作台全面焕新专属非换皮交互、13 套明亮风格与 8 套字体搭配），支持整包同步与热重载。欢迎提交 issues。",
       "category": "agent",
       "author": "stardustlc",
@@ -6131,8 +6170,8 @@
       "installable": false,
       "license": "MIT",
       "downloads": 2954,
-      "integrity": "sha512-PuPSFYCUz+t2geHd+M5WY6B34GU4+bXRLYKPbm8aliNBTr+K6N1rVKr5Eqvg060w/EHIBGxtBPpwPbHI8Dw/sA==",
-      "publishedAt": "2026-11-28T17:39:38.533Z",
+      "integrity": "sha512-rKoceeYdAzjePTo1rDJgFaui+27wrkDSixjyyS3aRGyBSc5i+pc1q1paENK/WCbSzvdcmPBb3eoNUtY/gIIWow==",
+      "publishedAt": "2026-11-29T03:29:24.168Z",
       "riskFlags": [
         "new-package"
       ]
@@ -6193,26 +6232,6 @@
       "integrity": "sha512-LffPCD1yFesGAZe4FZMUl4SkqzI0/IALcrEXLdZnNfGkxc0s0JPqg94SJSItsmiYwPylfPyC5yLB3MBtNKhVGQ==",
       "publishedAt": "2026-11-18T10:52:08.507Z",
       "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:@sunjuntao/dsh-prompt-library",
-      "name": "dsh-prompt-library",
-      "packageName": "@sunjuntao/dsh-prompt-library",
-      "version": "1.0.0",
-      "description": "DSH 提示词库插件：集中管理提示词（增删改查、标签分类、导入导出、AI 优化），聊天快捷收录与调用。 DSH Prompt Library plugin: manage prompts (CRUD, tags, import/export, AI polish), quick capture & reuse in chat.",
-      "category": "other",
-      "author": "master1Sun",
-      "homepage": "https://github.com/master1Sun/dsh-prompt-library#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 1051,
-      "integrity": "sha512-IghWCsVIufzgYh+TZhPtOx4DdtM4hFYiJBWpvSSaaPuH8R/EdXGht86SjvLQyTctW2iadpz/sm76Jto/39creQ==",
-      "publishedAt": "2026-11-18T07:54:41.577Z",
-      "riskFlags": [
-        "no-provenance",
         "new-package"
       ]
     },
@@ -6442,7 +6461,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 13466,
+      "downloads": 13405,
       "integrity": "sha512-zsS5PQjyx89OVMO/m9PexrmW/0sUxxscG16OrSpDYJ3prfWTYDc+NXj1cGqPn9JTK/LHaEmzIjWRFLpxuwT+ew==",
       "publishedAt": "2026-11-23T02:14:10.377Z",
       "riskFlags": [
@@ -6513,19 +6532,18 @@
       "id": "npm:@twinsearth/w2m-dsh-plugin",
       "name": "w2m-dsh-plugin",
       "packageName": "@twinsearth/w2m-dsh-plugin",
-      "version": "3.7.8",
-      "description": "Run one project across your own Windows and macOS machines from a single DeepSeek account, through 37 tools (18 fleet tools + 4 opt-in P2P WebRTC tools + 8 opt-in Teams tools + 7 opt-in P2P V2 file-plane tools). Four coordination modes (replicate, split,",
+      "version": "3.8.1",
+      "description": "Run one project across your own Windows and macOS machines from a single DeepSeek account, through 38 tools (19 fleet tools + 4 opt-in P2P WebRTC tools + 8 opt-in Teams tools + 7 opt-in P2P V2 file-plane tools). Four coordination modes (replicate, split,",
       "category": "tool",
       "author": "twinsearth",
       "homepage": "https://github.com/TwinsEarth/dsh-windows2macos",
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 3091,
-      "integrity": "sha512-sAXsbqopLkAONBgJtj177E+i/JnsT3ufdFyBgMmUvczAY+OT3nHR2b5PzI2uuriM3gelukrAogH5AkfyKo7oNQ==",
-      "publishedAt": "2026-11-27T19:48:50.250Z",
+      "downloads": 3323,
+      "integrity": "sha512-hHK3GQKLAPOnLqd7fN1+tvu2AcQk1lCRqU431/m3a+h8YLdfce8JsuSgdiwzYI97S1rZcy8f95itXtFsbzkNBQ==",
+      "publishedAt": "2026-11-28T23:44:10.176Z",
       "riskFlags": [
-        "no-provenance",
         "new-package"
       ]
     },
@@ -6714,7 +6732,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 498,
+      "downloads": 478,
       "integrity": "sha512-kXbIPPPUnank4K65mlXihSeBLO65ekc0cJ8pce5YEGLl+ddPi7wP3jURzBPMbFBQEYWp8vgnezi5FdlglJya+g==",
       "publishedAt": "2026-10-31T23:17:03.014Z",
       "riskFlags": [
@@ -6802,7 +6820,7 @@
       "id": "npm:@wjj865-code/dsh-orchestrator",
       "name": "dsh-orchestrator",
       "packageName": "@wjj865-code/dsh-orchestrator",
-      "version": "0.39.0",
+      "version": "0.42.0",
       "description": "给 DeepSeek Harness 加一位协调者：主会话拆活派子会话，进度与结论落进持久台账，带任务台、能力包、跨项目记忆与自动化。",
       "category": "other",
       "author": "wjj865-code",
@@ -6810,9 +6828,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 4364,
-      "integrity": "sha512-lH7pHntijDAUzyjM6Mcm2sAzpA5zIIUPmNsFliQSGPzjO6wbkIn725ZBQmXGMgZFBAdO4n+kVi2CEDJJ4Cw3jg==",
-      "publishedAt": "2026-11-28T20:15:45.725Z",
+      "downloads": 4184,
+      "integrity": "sha512-DNKeyArp0HnbOevrVvFZuq8pCJSoq1uDPh3IQn0JeOyWkJ9YKKhBJUEEdDVQXSskOHywV3fbDiGfeJYZ3jUAIA==",
+      "publishedAt": "2026-11-29T07:43:00.323Z",
       "riskFlags": [
         "new-package"
       ]
@@ -6834,6 +6852,26 @@
       "publishedAt": "2026-10-26T07:54:19.338Z",
       "riskFlags": [
         "no-provenance"
+      ]
+    },
+    {
+      "id": "npm:@wszhoho/dsh-file-attachment",
+      "name": "dsh-file-attachment",
+      "packageName": "@wszhoho/dsh-file-attachment",
+      "version": "0.7.5",
+      "description": "文件附件：拖拽/粘贴/上传文件（支持多文件）；图片与文档统一落盘到 .dsh-file-attachment 并以 @绝对路径 引用发送（文本模型可正常使用）；输入框内联显示图片缩略图预览与文件条目，聊天区图片同样渲染为可点击放大的缩略图、文件保持芯片样式；非多模态模型下图片自动调用可配置 VLM 识别生成中文描述回填草稿；文档/代码/配置文件可上传类型可在设置页配置；支持 PC 与移动端浏览器。File attachment plugin for DeepSeek Harness (DSH) web G",
+      "category": "ui",
+      "author": "wszhoho",
+      "homepage": "https://github.com/wszhoho/dsh-file-attachment#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 683,
+      "integrity": "sha512-j9YOtVdFzLnoG0BYrBo/f2cI4mlnD1r7YoZdrI3Pnt+y/V7rMiNyZszjChEdVBSzcng5VRDyejNagAchoy7ygA==",
+      "publishedAt": "2026-11-17T16:17:36.724Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
       ]
     },
     {
@@ -6872,6 +6910,25 @@
       "integrity": "sha512-L6q32rNrDBU3Q8xE0SGYMlieC8sKswrp5GOslGka4UnH+f4boxLXLLMgkceE+Ub/c+C2tQ2rsaHXky9bO3pXlw==",
       "publishedAt": "2026-08-21T05:02:22.629Z",
       "riskFlags": []
+    },
+    {
+      "id": "npm:@xi4z/dsh-utils",
+      "name": "dsh-utils",
+      "packageName": "@xi4z/dsh-utils",
+      "version": "0.18.3",
+      "description": "DeepSeek Harness utility bundle: a patch-only package that assembles six independently published components — the utils-agents preset/skill panel (nested SKILL.md discovery, model visibilities, skills, repositories and AGENTS.md), an unattended approval g",
+      "category": "agent",
+      "author": "xi4z",
+      "homepage": "https://github.com/xi4z/dsh-utils",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 2771,
+      "integrity": "sha512-UQq265Bs7OXHMi3rO+f0hZ7xtJBOBuY6xKxFr2hOY54CppOvtubAh5HOg0Gf/ItLbTwFy2QZGGpPwsxNwVU3eA==",
+      "publishedAt": "2026-11-29T05:40:53.091Z",
+      "riskFlags": [
+        "new-package"
+      ]
     },
     {
       "id": "npm:@xia-sc/dsh-cc-studio",
@@ -7167,23 +7224,6 @@
       ]
     },
     {
-      "id": "npm:@yiliang114/dsh-session-deck",
-      "name": "dsh-session-deck",
-      "packageName": "@yiliang114/dsh-session-deck",
-      "version": "0.1.10",
-      "description": "Codex-inspired activity and session management for DeepSeek Harness: track running, waiting, and unread sessions across workspaces.",
-      "category": "agent",
-      "author": "yiliang114",
-      "homepage": "https://github.com/yiliang114/dsh-session-deck#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 347,
-      "integrity": "sha512-MFnNDPM6+0flGOrckVDXKpI/nNXzSJlUiz9fYd7glZ3MrRUZ/3na+k0ccPTQziDPKNiQE8MISc5G2A7OEF+peQ==",
-      "publishedAt": "2026-10-25T05:52:33.200Z",
-      "riskFlags": []
-    },
-    {
       "id": "npm:@yolk_vat-y/dsh-project-memory",
       "name": "dsh-project-memory",
       "packageName": "@yolk_vat-y/dsh-project-memory",
@@ -7281,7 +7321,7 @@
       "id": "npm:@zaofan/dsh-qqbot",
       "name": "dsh-qqbot",
       "packageName": "@zaofan/dsh-qqbot",
-      "version": "1.13.37",
+      "version": "1.13.39",
       "description": "QQ Bot IM channel plugin for deepseek-harness (dsh)",
       "category": "agent",
       "author": "zaofan",
@@ -7289,9 +7329,9 @@
       "source": "npm",
       "installable": true,
       "license": "AFL-3.0",
-      "downloads": 5173,
-      "integrity": "sha512-xnyr6nvCtXNTBDrZmTDiKeXrl7Tuh1RzkkD5wKgTFbPHgI7vW9WBFAkeXEKVt824189KMvJRJbyxY7vNzY5jVg==",
-      "publishedAt": "2026-11-28T13:01:17.480Z",
+      "downloads": 5330,
+      "integrity": "sha512-EyxBxHjp9XpitVNFb69X4RplxKpgSWQfz+x6qP7EcLE68vgjLu8ONSVphB7TeE1BxcIBZEDeEwCpqtZ3vGHyHQ==",
+      "publishedAt": "2026-11-29T06:17:17.150Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -7396,29 +7436,10 @@
       ]
     },
     {
-      "id": "npm:@zhiqiangme/dsh-tavily-search",
-      "name": "dsh-tavily-search",
-      "packageName": "@zhiqiangme/dsh-tavily-search",
-      "version": "26.11.12",
-      "description": "为 DSH 注册 Tavily 网页搜索提供方，兼容旧版搜索接口，API Key 保存在 DSH 凭据库。",
-      "category": "tool",
-      "author": "zhiqiangme",
-      "homepage": "https://github.com/zhiqiangme/dsh-plugins/tree/main/dsh-tavily-search#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 304,
-      "integrity": "sha512-51tlfuTYjuZaCsWASAfUAb9hxb4nnpXHVedf4QUQp8OngzhJ1nQGTRDG5Qype0ah5zHnq2eWuUf97JJhHvZmMA==",
-      "publishedAt": "2026-11-12T07:18:23.284Z",
-      "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
       "id": "npm:@zifeng1023/dsh-bot",
       "name": "dsh-bot",
       "packageName": "@zifeng1023/dsh-bot",
-      "version": "0.3.11",
+      "version": "0.3.12",
       "description": "常驻 AI 队友：记得住、守得住、收得回。默认 dry-run 演习、执行前自动快照、可一键回滚，并支持错峰调度省钱。",
       "category": "agent",
       "author": "zifeng1023",
@@ -7426,9 +7447,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1060,
-      "integrity": "sha512-iSKzi9MTP0mSA67R5xBVYh6iTEGBKcEmr/0X9u4cNbkyWqmI5PMxIdWTRPUt+Oxo5bYNFh7U5vtVZ04Djx3wcQ==",
-      "publishedAt": "2026-11-27T14:27:03.454Z",
+      "downloads": 1029,
+      "integrity": "sha512-ov9JvUnABTkIWkRkExsAL+b1n9HVMQyVgVfDkSPK2IezBVbdZCOoOSXfr5htJwM/wRrykPCP4JzxHQQcXvOm5w==",
+      "publishedAt": "2026-11-29T05:16:30.815Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -7562,7 +7583,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 3446,
+      "downloads": 4072,
       "integrity": "sha512-DIJGpVpCLEZJawnN3fNGLW0xVB3B9kUhH/yYS/F9TkpIzGgFcC2EYVtB8mw4gan0UlJ1i9cHZz3uZ13Jw+b4EA==",
       "publishedAt": "2026-11-28T17:10:36.681Z",
       "riskFlags": [
@@ -7718,7 +7739,7 @@
       "source": "npm",
       "installable": false,
       "license": "Apache-2.0",
-      "downloads": 908,
+      "downloads": 870,
       "integrity": "sha512-mckl7dXgR3NrhPjLWLYevxWFh0FL2akTVmwF7SsQmiKQEN9cvkv98eriNyz2CNVMBYDY+8H146QAN5ZG6dpoLA==",
       "publishedAt": "2026-11-08T03:17:18.214Z",
       "riskFlags": [
@@ -7836,7 +7857,7 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 24677,
+      "downloads": 20610,
       "integrity": "sha512-hOOWWAcdqtQ0M1/+Dg7vfE+qDhqaTcrao+3jwsWQskCJjVSl8NN7stfvPLP9pnNK5nrW3fLTxWTNMdK1hiFdcQ==",
       "publishedAt": "2026-11-05T06:16:48.223Z",
       "riskFlags": [
@@ -7962,26 +7983,6 @@
       ]
     },
     {
-      "id": "npm:deepseek-plastic-memory",
-      "name": "deepseek-plastic-memory",
-      "packageName": "deepseek-plastic-memory",
-      "version": "3.12.1",
-      "description": "DeepSeek 可塑性记忆：给 DSH 用的分区式长期记忆，带遗忘曲线",
-      "category": "agent",
-      "author": "yixian520",
-      "homepage": "https://github.com/Yixianqzm/deepseek-plastic-memory#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 319,
-      "integrity": "sha512-uhbWJqdyxZkj/GaYZyOUyyt/D5PeK26K7md8DxztnH+tiJg6ypR824GOunHZJZw4Fhbhjx1PT1S2QnS+I+/iqw==",
-      "publishedAt": "2026-11-08T07:43:10.947Z",
-      "riskFlags": [
-        "no-provenance",
-        "new-package"
-      ]
-    },
-    {
       "id": "npm:deepseek-usage",
       "name": "deepseek-usage",
       "packageName": "deepseek-usage",
@@ -8053,7 +8054,7 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 15964,
+      "downloads": 17542,
       "integrity": "sha512-TAXQ5utFwhPJ3brUC41zdASCZBEMVPeC6MbJSnBTbL+brycImeSLRra7Kibwgrbc8GgjrXfYYbXbUFyyBXdh8w==",
       "publishedAt": "2026-11-28T05:36:22.656Z",
       "riskFlags": [
@@ -8072,7 +8073,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 40611,
+      "downloads": 37988,
       "integrity": "sha512-g2JbpNvv2fKKh0DRiUqwbW2JNOTa7PGSltYPl4dg6Q4iuJE1eVPmFzw4/nVSNYKJR5YpMU4wKPgsL+azhq0iUw==",
       "publishedAt": "2026-11-25T06:10:49.053Z",
       "riskFlags": [
@@ -8265,7 +8266,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 136030,
+      "downloads": 128230,
       "integrity": "sha512-GIZyQ7js3ARgFxHHr7dW9KGLm1V9U8yWbVSNNWgp7bcES5ykwIHd24AZc1ip87BK3Y6UWUoCZz9AiplJMa9kkg==",
       "publishedAt": "2026-11-26T05:09:39.038Z",
       "riskFlags": [
@@ -8309,26 +8310,6 @@
       "integrity": "sha512-S0sj5KBIRDQMJ/7Hu+1tHp0yEQuXulkHcz+NeP473Wpq9m3q98fb2dp+/trGdvrJ0PIyW0KTXaHKkhqWlcy6bQ==",
       "publishedAt": "2026-11-28T20:24:04.957Z",
       "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-agent-picker",
-      "name": "dsh-agent-picker",
-      "packageName": "dsh-agent-picker",
-      "version": "0.6.2",
-      "description": "Agent 模式选择器：像推理档位那样选定一个外部 Agent CLI（Claude Code / Codex / Qwen / Gemini / Aider / Goose / Hermes / OpenClaw / Ollama…）作为默认执行体。Agent 目录是数据驱动的：加一个新 Agent 只需加一条数据，不必改代码。",
-      "category": "agent",
-      "author": "successiseasy",
-      "homepage": "https://github.com/Ok541151/cwk#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 381,
-      "integrity": "sha512-Ex7GQCahD9j8Koc5EBVqUJ6xu5wQaMp3D0u6R6jS6GxfnL3vKoHh+8NOPf56BICKMMg6+v93Rj2K9mo4/arIAQ==",
-      "publishedAt": "2026-11-01T14:29:19.096Z",
-      "riskFlags": [
-        "no-provenance",
         "new-package"
       ]
     },
@@ -8383,7 +8364,7 @@
       "source": "npm",
       "installable": true,
       "license": "SEE LICENSE IN LICENSE",
-      "downloads": 1162,
+      "downloads": 1323,
       "integrity": "sha512-o0MwQY42EcD7F1jI9NN9uyhCYUbATHaMKIgUDe0NxRbk73jrmq5VZL2UmUmAOc8BeUxo/rsZ6GDX1iNskCCt2g==",
       "publishedAt": "2026-11-21T05:28:23.616Z",
       "riskFlags": [
@@ -8406,6 +8387,26 @@
       "downloads": 869,
       "integrity": "sha512-yu4sG74YK6DKdZbjXJgLvGNTUfQ7YlFTSVlXZ/YZ6KNQ6cM4ml35Jp113oy0AEeFvrPNy+MzpIjWeoIXHZA8BA==",
       "publishedAt": "2026-11-18T12:40:27.004Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
+      "id": "npm:dsh-agent-team-playbook",
+      "name": "dsh-agent-team-playbook",
+      "packageName": "dsh-agent-team-playbook",
+      "version": "1.38.4",
+      "description": "DeepSeek Harness plugin that brings an executable multi-agent collaboration workflow (charter, triage tiers, six-stage pipeline, audit gates, experience library): a read-only /agent-team command plus a collision-aware installer for the documents.",
+      "category": "agent",
+      "author": "ChongCyrus",
+      "homepage": "https://github.com/ChongCyrus/agent-team-playbook",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 3919,
+      "integrity": "sha512-9ThNMb4ps77nCxDU9zfAirqCashObLJHs6PBCRiFqb90yYprxdj9RfhYGqIPN23zGz5gDSm5+oo1MXlFTFkVAg==",
+      "publishedAt": "2026-11-29T03:11:35.931Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -8446,6 +8447,26 @@
       "downloads": 3720,
       "integrity": "sha512-hiGtb9VqiZLhuUmH3JOjxlPrqglEBbK+4Fxaahr4wvOrMHMA3VIXAlfntDQkVvw2VBVSqez5dIQGlO0ocfqDlQ==",
       "publishedAt": "2026-11-22T19:59:05.572Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
+      "id": "npm:dsh-agnes-create",
+      "name": "dsh-agnes-create",
+      "packageName": "dsh-agnes-create",
+      "version": "0.14.2",
+      "description": "Agnes 创作：在 DeepSeek Harness 里出图、出视频，也能让 agent 在对话里直接调用。图片支持文生图 / 图生图 / 多图合成（agnes-image-2.5-flash）；视频支持文生 / 首尾帧关键帧 / 参考图三种模式与 seed（agnes-video-2.5-flash，720P，4–12 秒）。侧边栏面板 + 模型工具双通道，视频任务由宿主推进、刷新或重启可接回；提示词写进图片（PNG iTXt / JPEG COM）悬停可看可复制；可浏览输出目录、历史 24 条、模型",
+      "category": "agent",
+      "author": "xiaoyi-npm",
+      "homepage": "https://github.com/zxygithub/dsh-agnes-create#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 569,
+      "integrity": "sha512-4qsvfWSTWvG5f/xSC/OH9bVLB7C2XWGbnob5MVYttnqHIb8fss0nQPjjYiD+xRL3B5bPZBS+j2m9ZRsKt8oFcQ==",
+      "publishedAt": "2026-11-29T01:43:17.021Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -8534,7 +8555,7 @@
       "id": "npm:dsh-agy-link",
       "name": "dsh-agy-link",
       "packageName": "dsh-agy-link",
-      "version": "0.6.115",
+      "version": "0.6.116",
       "description": "Google Antigravity (agy CLI) models for DeepSeek Harness — stream Gemini/Claude/GPT-OSS subscriptions into DSH with thinking, tool activity, token usage and in-GUI Google OAuth login.",
       "category": "model",
       "author": "zxasdfsky",
@@ -8542,9 +8563,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 16555,
-      "integrity": "sha512-/q/cIkpMS7d7lyniCTzcauwRnDsyH0qe+/F1y0FdO0A3DnBxmaKPy19kzIup3zjO22/axFtvYOWKXrcK9o4lbw==",
-      "publishedAt": "2026-11-28T19:04:01.031Z",
+      "downloads": 16466,
+      "integrity": "sha512-PJ5g6d0MWUzELr2Q8Kjzhu/rcc72BhZFXOrCuJPwejQ7OAIK2qLmT6909Sgi8JTmrH6zaDXTXPX0e6uuwwxhNA==",
+      "publishedAt": "2026-11-29T00:01:29.969Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -9179,6 +9200,26 @@
       ]
     },
     {
+      "id": "npm:dsh-artcraft-plugin-photocraft",
+      "name": "dsh-artcraft-plugin-photocraft",
+      "packageName": "dsh-artcraft-plugin-photocraft",
+      "version": "0.2.15",
+      "description": "DSH plugin: drive PhotoCraft (raster image editing) headlessly through its own CLI and MCP server.",
+      "category": "agent",
+      "author": "lzn1998",
+      "homepage": "https://github.com/lznnnnn1998/dsh-artcraft/tree/main/dsh-plugins/plugin-photocraft",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT OR Apache-2.0",
+      "downloads": 256,
+      "integrity": "sha512-aQkcPabpJqKIjTXe34gsPUc1zG311HXBKLhdyofWb0v+DxKoh5Nziet8jhknmLJad4//1SiXTIiRn9bgqMuy7g==",
+      "publishedAt": "2026-11-09T20:19:31.254Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:dsh-artcraft-plugin-soundcraft",
       "name": "dsh-artcraft-plugin-soundcraft",
       "packageName": "dsh-artcraft-plugin-soundcraft",
@@ -9213,26 +9254,6 @@
       "downloads": 293,
       "integrity": "sha512-pT3roDxi8lfCNezvdJSDn0u2CA4v07uzAGD6A7KkY4XERFbVk3mkgzWfT0uyNrDCnTmfEoBiukX6k0eVuIX7Fw==",
       "publishedAt": "2026-11-09T20:20:45.779Z",
-      "riskFlags": [
-        "no-provenance",
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-artcraft-plugin-wordcraft",
-      "name": "dsh-artcraft-plugin-wordcraft",
-      "packageName": "dsh-artcraft-plugin-wordcraft",
-      "version": "0.2.15",
-      "description": "DSH plugin: drive WordCraft (word processing) headlessly through its own CLI and MCP server.",
-      "category": "agent",
-      "author": "lzn1998",
-      "homepage": "https://github.com/lznnnnn1998/dsh-artcraft/tree/main/dsh-plugins/plugin-wordcraft",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT OR Apache-2.0",
-      "downloads": 309,
-      "integrity": "sha512-Mk+6ZEU8ZBYSKWsnh6wTZgiNHs7J6tmUdWHPFcKhFdo2Y512MatnXUgYlh6yi5RWREPACQjk5sXOn7sBEA3SkQ==",
-      "publishedAt": "2026-11-09T20:20:17.924Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -9359,7 +9380,7 @@
       "id": "npm:dsh-astro-plan",
       "name": "dsh-astro-plan",
       "packageName": "dsh-astro-plan",
-      "version": "0.4.18",
+      "version": "0.4.22",
       "description": "星野计划（by Sirius YANG）：按 16 类拍摄目标、全国 305 站、最长 5 年检索，结合光污染、方位、月相、星历事件与 7 天天气，给出推荐排序、地景、焦段与曝光；每条结果附 Stellarium 风格 3D 天球画面模拟（真实银河等值线、真实月相、实测天际线）。",
       "category": "other",
       "author": "Sirius YANG",
@@ -9367,9 +9388,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 2932,
-      "integrity": "sha512-Kv6Ndzt4caJDaSQhEriYo/bIrw+K5/Q/KPt0FGmUbTFfuOA4Mz4fcq8o9oMa6uNxGq1dYkkiZd/pnxhBhjPi0A==",
-      "publishedAt": "2026-11-28T14:33:26.278Z",
+      "downloads": 3635,
+      "integrity": "sha512-KLlf3VZHjQvZTfcELUg7jCOfWIS4iQFIHo7MnyAOKrhKahn6Y9th8VxLa4541qEaYZPfp6iiGNEowuCGS0ZxIw==",
+      "publishedAt": "2026-11-29T07:52:24.667Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -9417,17 +9438,17 @@
       "id": "npm:dsh-aupdate",
       "name": "dsh-aupdate",
       "packageName": "dsh-aupdate",
-      "version": "0.8.7",
-      "description": "定时检查 DSH 插件更新，串行安装后就地生效，不重启；支持多种调度节奏、失败抑制、按包回滚，并在动手前留快照、忙时自动让开；不更新/只更新哪些插件改成勾选，发现更新在右下角提醒，日志最新在最上面，并在「设置 → 插件更新」里有独立一页。",
+      "version": "0.8.13",
+      "description": "定时检查 DSH 插件更新，串行安装后就地生效，不重启；插件页「版本管理」可看全部版本并切换，支持多种调度节奏、失败抑制、按包回滚、安装源切换与装前兼容性预检，动手前留快照、忙时自动让开，装失败会自动恢复。",
       "category": "other",
       "author": "ch8023",
       "homepage": "https://github.com/CalmSun/dsh-aupdate#readme",
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 3599,
-      "integrity": "sha512-gbqkVPY/pSiucetibAG2WaeG+u0p2mgMAZmUTmzLGS6eYQeeCai3N92A4AEyrVAZABnew0trv3KQOdJiCaJgsg==",
-      "publishedAt": "2026-11-27T11:39:41.557Z",
+      "downloads": 4869,
+      "integrity": "sha512-Ddt0V4fFtSKVHpUYeuJ0ka0fvpfejpav0EAOJlquzqoEhFl+D/ADWk/05oWbG7KtDKajL9uNqWeh3LPZZLX3rw==",
+      "publishedAt": "2026-11-29T05:26:16.706Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -9524,7 +9545,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 5845,
+      "downloads": 7955,
       "integrity": "sha512-M6fdlVTpf9pkmg9JznVZUKasZv1V2rSdVk1f4QvJ0VntYNP1VmPQ/DJQBw9vYotl3oM9fjEba+1JVSDi27jh7A==",
       "publishedAt": "2026-11-19T19:38:11.059Z",
       "riskFlags": [
@@ -9974,8 +9995,7 @@
       "integrity": "sha512-I3ahm0EdC7mmRLU+7/8O3NQlELkgj13xVGdpXGOhYlgqLghdIE8/GrKMkpuZxWUjSOCeS3cMsW+QALlKkx3nJg==",
       "publishedAt": "2026-10-30T04:57:41.537Z",
       "riskFlags": [
-        "no-provenance",
-        "new-package"
+        "no-provenance"
       ]
     },
     {
@@ -10226,7 +10246,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 8300,
+      "downloads": 8507,
       "integrity": "sha512-RerwDIFUkFEclucagtboxWT0R+/sp2mEYow9k8bKBS2Zxy9dCVmWQZkouDW+CMCec6/7iErRkgjnA1SYyt1SVA==",
       "publishedAt": "2026-11-28T13:27:39.238Z",
       "riskFlags": [
@@ -10246,7 +10266,7 @@
       "source": "npm",
       "installable": true,
       "license": "AFL-3.0",
-      "downloads": 4356,
+      "downloads": 6645,
       "integrity": "sha512-o73gQ3wEkbrau55CjnmkYIybssK+FRGHGBxo0Oulke6I6rJPhmkRGVq5GW/AyE83+LiEAJXwz5I6xReAecfueg==",
       "publishedAt": "2026-11-28T16:05:45.660Z",
       "riskFlags": [
@@ -10357,7 +10377,7 @@
       "id": "npm:dsh-bundle-antigravity-acp",
       "name": "dsh-bundle-antigravity-acp",
       "packageName": "dsh-bundle-antigravity-acp",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "description": "DeepSeek Harness host bundle that talks to the official Antigravity ACP server over stdio (Agent Client Protocol v1).",
       "category": "agent",
       "author": "alaic",
@@ -10366,8 +10386,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 3487,
-      "integrity": "sha512-dsPHaGKOryePGo/mHiAy+mW2a5QY/MuKKvtNizSaQRRNlbrEzx2CWDUe0TmVicK40WXGao/lbFJdfoX2Ac8pHA==",
-      "publishedAt": "2026-11-28T08:58:43.217Z",
+      "integrity": "sha512-Zex2uuPBslIU+feo3UlSH/Pp0+3U7++MTOy3V7T5SOwGGjK29oJ08yIdNKe8p4XV/acYGGAw5KvS0JtN9o2WaQ==",
+      "publishedAt": "2026-11-29T02:24:10.033Z",
       "riskFlags": [
         "new-package"
       ]
@@ -10441,7 +10461,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1418,
+      "downloads": 1857,
       "integrity": "sha512-yrythW7d8LpTExCR2xjIWAAFXx+7QMsWA+seoD/yRFoBwAnIHs6KUfRAno05p3baHxPyZmMC7YRl/xuJ/D9hvA==",
       "publishedAt": "2026-11-22T04:20:05.822Z",
       "riskFlags": [
@@ -10453,7 +10473,7 @@
       "id": "npm:dsh-cad-studio",
       "name": "dsh-cad-studio",
       "packageName": "dsh-cad-studio",
-      "version": "0.40.0",
+      "version": "0.42.0",
       "description": "CAD Studio — FreeCAD 桥（给 AI 的 14 个工具）+ Web 右栏 3D 面板：建模/装配/关节运动/出图/多页签查看",
       "category": "other",
       "author": "stofone",
@@ -10461,9 +10481,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 9930,
-      "integrity": "sha512-Oaw/EZ7paYANrsVaB2/W2imicfJsjkbaLZmErX8s5tvwkHUaZ+d5RgOh/JB6QxLO3lLWmiRtGFdM5G6dzMiuEg==",
-      "publishedAt": "2026-11-27T11:02:43.259Z",
+      "downloads": 12368,
+      "integrity": "sha512-CHJCyhThIYiZs2GHdvzbQJ53vEj87nIxcq4y/B1pTBOZA5AkopOztte2zDCPBciooPQB0o2SLEq18U5lScVbpQ==",
+      "publishedAt": "2026-11-29T06:20:48.268Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -10473,7 +10493,7 @@
       "id": "npm:dsh-calendar",
       "name": "dsh-calendar",
       "packageName": "dsh-calendar",
-      "version": "0.21.8",
+      "version": "0.21.9",
       "description": "DeepSeek Harness 原生日历工作台：默认 Bento 卡片工作室与今日聚焦条（倒计时、冲突状态与一键新建），CalDAV 日程管理、月/周/议程视图、空闲时段建议、ICS 预览导入、4 套布局与 13 套设计风格 + 8 种字体切换。欢迎提交 issues 和 PR。",
       "category": "agent",
       "author": "stardustlc",
@@ -10482,8 +10502,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 2689,
-      "integrity": "sha512-iCWe23Gov8CB8X8Xq8f4JzZNuWfJVYBRd04hRkmW6YqHT45IqY2I6Vka3rZzX3vZWuT8XY7R8b8KbPMJU5uNnw==",
-      "publishedAt": "2026-11-28T14:12:51.876Z",
+      "integrity": "sha512-dAQfyS7WtIoRADsc2A1G1ed0e+6Brs1K2iIdeQFxcTpBFYpjgDF5lmBGE6Vf0NT7sy9JENPdjtd8oMm2EgU6dA==",
+      "publishedAt": "2026-11-29T03:23:54.267Z",
       "riskFlags": [
         "new-package"
       ]
@@ -10738,9 +10758,7 @@
       "downloads": 722,
       "integrity": "sha512-jrbr2+/tI3h3lNRrSww64EIjFJRjhsGpGr0qiMo23pr32pb8aYHrwoTSjYKks96SQnXyQ/ub+m7KN2Q64ozkJg==",
       "publishedAt": "2026-10-30T05:32:22.770Z",
-      "riskFlags": [
-        "new-package"
-      ]
+      "riskFlags": []
     },
     {
       "id": "npm:dsh-checkin-all",
@@ -11120,7 +11138,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 3596,
+      "downloads": 5064,
       "integrity": "sha512-1+LWQ9hJGzIjuqvbKfpXMTwFHoY/NWb+k/USbxkJM9YmTbn/On3GXPUJ4RRmOAXUwis7Z4sBYjpRwOvx3OJPxg==",
       "publishedAt": "2026-11-23T03:04:38.067Z",
       "riskFlags": [
@@ -11239,26 +11257,6 @@
       "downloads": 647,
       "integrity": "sha512-8mxx+oSjMuKYtB00vujAI5OoqQzqh8poDFWPpW3WSbCBJ91zhhPou9AlvZicRT5Yigy60ZsKIfO0rB6RRtqJog==",
       "publishedAt": "2026-11-10T03:00:39.045Z",
-      "riskFlags": [
-        "no-provenance",
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-cmd-guard",
-      "name": "dsh-cmd-guard",
-      "packageName": "dsh-cmd-guard",
-      "version": "0.4.2",
-      "description": "Structural command parser for DeepSeek Harness. Eight layers read every command, the stated intent is checked against the action, and hard denies cannot be overridden. Fail closed by design.",
-      "category": "tool",
-      "author": "silverwryyy",
-      "homepage": "https://github.com/silverwryyy/dsh-cmd-guard#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 167,
-      "integrity": "sha512-8ObBjR8JDS9objM3OJ4CLFhMf0lvvnyNz+pn/EGIWB9w6Weu9gaEYxRHmLUwWisKCMASuZVQMghkMUKqUqTDHA==",
-      "publishedAt": "2026-11-15T09:58:23.649Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -11491,7 +11489,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1796,
+      "downloads": 1931,
       "integrity": "sha512-+tjtYtiSMhqJQra3oSfec2KSRMeP35nGW1XYTKRzsrO11lmbjlBqwmYguQA/+ga3QNRzQxREPW01qP/v4iTJHw==",
       "publishedAt": "2026-10-18T02:23:55.852Z",
       "riskFlags": [
@@ -11812,7 +11810,7 @@
       "id": "npm:dsh-composer-quill",
       "name": "dsh-composer-quill",
       "packageName": "dsh-composer-quill",
-      "version": "0.33.11",
+      "version": "0.33.12",
       "description": "在 DSH 的输入框里提前把话写好：回合结束后给出下一句，打字时补完后半句，顺手修掉错字和标点。",
       "category": "model",
       "author": "GitHub Actions",
@@ -11820,9 +11818,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 9436,
-      "integrity": "sha512-7T2Zscc3mZSVxyNyVKWZrtoepx30Vlc4CgiClntxu/hVk9bp474ZXEd2DJ0B1pajNP/enxkDCSf+1vcXd4ttUg==",
-      "publishedAt": "2026-11-28T17:25:05.955Z",
+      "downloads": 7770,
+      "integrity": "sha512-AkneiCKyMWh872VmAngOuGXnxZVHy/h3VOkkr2hi0KEqeblj5+G6LEp4kEXoXq3+SZl51IqLcunxGEWsopk/4Q==",
+      "publishedAt": "2026-11-29T05:26:39.773Z",
       "riskFlags": [
         "new-package"
       ]
@@ -11908,6 +11906,26 @@
       ]
     },
     {
+      "id": "npm:dsh-concierge",
+      "name": "dsh-concierge",
+      "packageName": "dsh-concierge",
+      "version": "0.32.0",
+      "description": "Maintenance center for DeepSeek Harness: checks the desktop app feed and installed plugin updates, updates and rolls back plugins, watches GitHub sources, and keeps long chats smooth.",
+      "category": "integration",
+      "author": "lysqy",
+      "homepage": "https://github.com/coldrainthreeautumnleaves/dsh-concierge#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 3799,
+      "integrity": "sha512-BGDI1+L8hRMoytxPevUfEnZKoQ2WILpgpqpXXvphSaU251RWHJAZqfLMBRT9P3QfDY7vMA3gWfBlqFC+g9vhjA==",
+      "publishedAt": "2026-11-29T07:12:50.948Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:dsh-config-manager",
       "name": "dsh-config-manager",
       "packageName": "dsh-config-manager",
@@ -11938,7 +11956,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 8012,
+      "downloads": 8883,
       "integrity": "sha512-8CKbUGo/K3HA3Xl5Z4l3bqOZBApgyXSQyHYZGdWnyskBe/YmSS4OU+VI1HSQG80xBlVwCbZI+goYDIBqHDoAIA==",
       "publishedAt": "2026-11-28T09:44:23.307Z",
       "riskFlags": [
@@ -12142,25 +12160,6 @@
       "publishedAt": "2026-11-28T09:35:48.420Z",
       "riskFlags": [
         "no-provenance",
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-construction-doc-check",
-      "name": "dsh-construction-doc-check",
-      "packageName": "dsh-construction-doc-check",
-      "version": "0.1.6",
-      "description": "扫描施工项目资料目录，报告缺哪些规定资料、哪些像是过期版本、哪些文件是空的。",
-      "category": "other",
-      "author": "PerryLink",
-      "homepage": "https://github.com/PerryLink/dsh-construction-doc-check#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "Apache-2.0",
-      "downloads": 341,
-      "integrity": "sha512-WcWRirbllLcV0VGe15HeGGrm8wdr8FPQxAqEoBPHhiefMLPU0Hlzukn8N9Hjw0COh78ixHBHeobkM6XNPC/D5w==",
-      "publishedAt": "2026-11-22T16:18:03.091Z",
-      "riskFlags": [
         "new-package"
       ]
     },
@@ -12677,7 +12676,7 @@
       "id": "npm:dsh-damage-pulse",
       "name": "dsh-damage-pulse",
       "packageName": "dsh-damage-pulse",
-      "version": "4.3.8",
+      "version": "4.3.13",
       "description": "DeepSeek Harness balance monitor with a whale-girl companion and cache-aware damage animations for every token charge.",
       "category": "other",
       "author": "wssfk",
@@ -12685,9 +12684,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1587,
-      "integrity": "sha512-HdeZw8G5PpE6odTl+VIw/JRR8znbAVP3G/j2WmzZ3yhD1MPykI/e4MrwpzQOnBKycB3dWD6zvx1io6zeHebjVw==",
-      "publishedAt": "2026-11-24T15:12:53.630Z",
+      "downloads": 1534,
+      "integrity": "sha512-KEIPA386N8cGvG2UW9yqrqt3vwgLBykIDDEmlnGo9zeWwfCgEamnPKQJzNYF8AH5iGxweHjN7r8tSG19p8Nzbw==",
+      "publishedAt": "2026-11-29T07:42:26.559Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -12795,7 +12794,7 @@
       "id": "npm:dsh-deep-ptc-mode",
       "name": "dsh-deep-ptc-mode",
       "packageName": "dsh-deep-ptc-mode",
-      "version": "2.6.1",
+      "version": "2.6.2",
       "description": "Deep PTC for DeepSeek Harness: interruptible jobs, selectable shells, uncapped interactive cards, high-capacity project cards, a task brief that verifies acceptance as the work proceeds, per-skill model visibility, deep sleep mode for unattended runs, adj",
       "category": "agent",
       "author": "lishize20040802-rgb",
@@ -12803,9 +12802,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 6044,
-      "integrity": "sha512-TLIF+ZyUDIiyFgHz1BTMBQm5Y5bo60J+MZmY2vvXdU9/kMfeFnk3Ko2tJ/ri50t1plw2p9lwfM+tNs+0e0v5ng==",
-      "publishedAt": "2026-11-27T17:40:14.461Z",
+      "downloads": 6561,
+      "integrity": "sha512-/y/FT2xnCTzPhlYnpTevCVvI+oaRBqo4dIG9nnm6MXUYIGbwGmfzX70E3FFboLflHltlFFM7pbejQDBFr6AOJw==",
+      "publishedAt": "2026-11-29T04:23:32.721Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -12992,17 +12991,17 @@
       "id": "npm:dsh-deja",
       "name": "dsh-deja",
       "packageName": "dsh-deja",
-      "version": "0.25.1",
-      "description": "deja-vu MCP memory and session history search for DeepSeek Harness and DSH Desktop across fifty-one other coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI) — local index, no LLM.",
+      "version": "0.25.2",
+      "description": "deja-vu MCP memory and session history search for DeepSeek Harness and DSH Desktop across fifty-two other coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI) — local index, no LLM.",
       "category": "agent",
       "author": "vshulcz",
       "homepage": "https://vshulcz.github.io/deja-vu/guide/memory-for-dsh.html",
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 2261,
-      "integrity": "sha512-Mit1QIRCTGLIHyK3X7n4JcIkMVdTyrSv1dNoYJIBxrRCoo8uBGmJF08OZg3tvs0JHFDoJdm1AE/D7cPNJr8SGg==",
-      "publishedAt": "2026-11-24T15:01:05.632Z",
+      "downloads": 2209,
+      "integrity": "sha512-O0FYKXZRyQJDisJyxTky/mPHm3WPOfrlSeCDXIFpaAq//FkMpSEKNMbQnpVd0yVziMp6V3y1wHh5DaJTEt3Y/w==",
+      "publishedAt": "2026-11-28T21:46:25.170Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -13072,7 +13071,7 @@
       "id": "npm:dsh-design-studio",
       "name": "dsh-design-studio",
       "packageName": "dsh-design-studio",
-      "version": "1.5.0",
+      "version": "2.0.0",
       "description": "Design workbench in the DeepSeek Harness right sidebar: watch web / app / mini program / poster screens generate on a canvas with device frames, click an element or mark it up with a brush to send it to the chat, open existing HTML pages, tweak design tok",
       "category": "ui",
       "author": "GitHub Actions",
@@ -13080,9 +13079,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 5261,
-      "integrity": "sha512-jh3a7ouLgAk1xuBnxpDvLk5hrGFD3DJJ3ePM4Nf5+zf+4JMPGsB8kmhf4q6Leu3aIA433u3KTO87kLHwR3pKxg==",
-      "publishedAt": "2026-11-25T15:18:20.225Z",
+      "downloads": 5046,
+      "integrity": "sha512-NSp9btGavGAUiibJ1eWhO5k5HB0Qvm3e+HxxbYSNV/iEB6JyUfLJYG9FcvwNG/u7f1wKV9Kmcl9776zmdawo0Q==",
+      "publishedAt": "2026-11-29T07:32:46.122Z",
       "riskFlags": [
         "new-package"
       ]
@@ -13543,7 +13542,7 @@
       "id": "npm:dsh-eda-mcp",
       "name": "dsh-eda-mcp",
       "packageName": "dsh-eda-mcp",
-      "version": "1.1.10",
+      "version": "1.1.11",
       "description": "DeepSeek Harness (DSH) plugin — connects DSH to JLCEDA Pro (EasyEDA Pro) via a local MCP bridge and draws schematics through the JLCEDA extension API.",
       "category": "integration",
       "author": "DSH-EDA-MCP contributors",
@@ -13551,9 +13550,9 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 729,
-      "integrity": "sha512-CRik0o1lw4FtUfQqCVsYkzd/xxj8/PrtMSnJwmMawwxvHtXRsqIn7jeBV4z1Sp9L1tVtSo9EspsqRRFFAMflqg==",
-      "publishedAt": "2026-11-26T13:08:13.287Z",
+      "downloads": 857,
+      "integrity": "sha512-w0tsokYtoA8aqMuQvxALUKqqtVCzGbxWkJvNydMyT7MWI7ayvaVtz2Df2Nm2Nieu0vNTUdUAsUXklLx47xRq5A==",
+      "publishedAt": "2026-11-29T03:45:01.681Z",
       "riskFlags": [
         "new-package"
       ]
@@ -14307,7 +14306,7 @@
       "source": "npm",
       "installable": false,
       "license": "MIT",
-      "downloads": 7452,
+      "downloads": 7461,
       "integrity": "sha512-BPCROoqN0qnVZFodhXlRzzUG6zZ6Y/sY62Id824tSKJ3opzuxZ0SVe3kQLwYgJs/zsZuEHl0GY9i3E17wmWtkw==",
       "publishedAt": "2026-08-19T07:40:50.638Z",
       "riskFlags": [
@@ -14378,7 +14377,7 @@
       "id": "npm:dsh-fish-soul",
       "name": "dsh-fish-soul",
       "packageName": "dsh-fish-soul",
-      "version": "0.19.10",
+      "version": "0.19.11",
       "description": "鱼 · 人格、按人记忆（可纠正、有印象、能导入旧聊天记录）、日程自走与主动开口，直连 SnowLuma 收发 QQ（群里会自己插话），B站 / 抖音小号私信与自己刷视频；按功能选模型并统计用量花费，能听会说 QQ 语音、收藏表情包、学群里的梗，可选上网查；心情影响说话、去 AI 味、每个群的设定、按聊天选模型、每晚写日记、每周记忆存档与可选周记（DSH 插件，单角色 feiyu ，v0.18.23）",
       "category": "agent",
       "author": "GitHub Actions",
@@ -14386,9 +14385,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 7462,
-      "integrity": "sha512-p3sOSoPUAAe0wGP1rUB7X+sI4jU+UEznHwbrJbwIz/ap2c1PZpDF6r09/ux04yfaHxptwwPtH3lsHmrG7FHNlA==",
-      "publishedAt": "2026-11-28T16:33:02.508Z",
+      "downloads": 7286,
+      "integrity": "sha512-uzZLB3ZPTHYPcDblpv/JiaaePMEVNpBe1GBwk/zYTiBFCUKG+tyq8B4mIvQKQ5F6yUmRMUvdA9QayHermMnaWA==",
+      "publishedAt": "2026-11-29T07:28:04.036Z",
       "riskFlags": [
         "new-package"
       ]
@@ -14397,7 +14396,7 @@
       "id": "npm:dsh-fishkit",
       "name": "dsh-fishkit",
       "packageName": "dsh-fishkit",
-      "version": "0.4.7",
+      "version": "0.5.0",
       "description": "用经历去塑造小肥鱼的插件：聊过的事记得住，心情会变还能自己记，会自己长出性格，对谁都有好恶，闲着时还会自己找点事做；记得每句话被接住没有，会生闷气也会自己回头想，错题攒够三次就长成规矩，还会回头看自己怎么变的。",
       "category": "agent",
       "author": "dangaoyu21-netizen",
@@ -14405,9 +14404,9 @@
       "source": "npm",
       "installable": true,
       "license": "AGPL-3.0-or-later",
-      "downloads": 282,
-      "integrity": "sha512-P/jGAfc9KW5XOuzUHoNg5TzZVikVVQ9UW7RVTp5MrN2Tp5+ML1TyZNEqZgxp4q0A/aS18Tj/oSWVKAizjEH7DA==",
-      "publishedAt": "2026-11-26T06:55:34.569Z",
+      "downloads": 548,
+      "integrity": "sha512-IFKTUAIPY83zcU4N878JNoIJPNE+nsXM/KmEmRIWmJl+4x2C4Titi3QRs7RFLHmJG5y9YUlFXsv4p8cXgYn7/A==",
+      "publishedAt": "2026-11-29T07:16:22.033Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -14626,26 +14625,6 @@
       "downloads": 39478,
       "integrity": "sha512-JKaAccIm16+Tc1B38Mf0KPITE0ubBsal1/XeHJy9TFILbLy122gxRAbYay4WYVZBkzeeGNUypGumI6yR+TJeeA==",
       "publishedAt": "2026-11-28T13:41:22.640Z",
-      "riskFlags": [
-        "no-provenance",
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-freeroute",
-      "name": "dsh-freeroute",
-      "packageName": "dsh-freeroute",
-      "version": "0.11.2",
-      "description": "Free-tier model aggregation for the DeepSeek Harness (dsh): registers the freeroute provider over a pool of free-quota upstreams (OpenCode Zen / B.AI / OpenRouter / SenseNova built in, plus remote catalogs and custom gateways), transparent failover before",
-      "category": "model",
-      "author": "dushaobindoudou",
-      "homepage": "https://github.com/dushaobindoudou/dsh-freeroute",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 498,
-      "integrity": "sha512-yWezm5PhBSBnMhUqv52p9f8fs9fdfSt93Q6t+35ezAJSirJ7tISBrSl2RHuHAUugl0Ip9pxGcId+tMVFLAySWw==",
-      "publishedAt": "2026-11-22T00:55:41.255Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -15122,25 +15101,6 @@
       ]
     },
     {
-      "id": "npm:dsh-gongwen-word-check",
-      "name": "dsh-gongwen-word-check",
-      "packageName": "dsh-gongwen-word-check",
-      "version": "0.2.15",
-      "description": "公文格式要素核对（按公开的党政机关公文格式标准核对版头与主体要素，仅提示差异，不作出定性结论）",
-      "category": "other",
-      "author": "PerryLink",
-      "homepage": "https://github.com/PerryLink/dsh-gongwen-word-check#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "Apache-2.0",
-      "downloads": 385,
-      "integrity": "sha512-EgPbuGaMs1ooeE5kH7IlNFq8F9KPNpu7G+OVZPeQfH0hio59pODluaMHLBl1F470dSm2H4Pbdm6gEe0gj48eCw==",
-      "publishedAt": "2026-11-22T16:22:59.630Z",
-      "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
       "id": "npm:dsh-goodies",
       "name": "dsh-goodies",
       "packageName": "dsh-goodies",
@@ -15357,22 +15317,21 @@
       ]
     },
     {
-      "id": "npm:dsh-harness-one",
-      "name": "dsh-harness-one",
-      "packageName": "dsh-harness-one",
-      "version": "0.13.0",
-      "description": "Workflow One - Visual AI workflow orchestrator for DeepSeek Harness (dsh): multi-agent DAGs, live execution, recovery, and Feishu integration (single-package edition)",
+      "id": "npm:dsh-harness-kit",
+      "name": "dsh-harness-kit",
+      "packageName": "dsh-harness-kit",
+      "version": "0.3.4",
+      "description": "Multi-agent engineering workflow for DeepSeek Harness: roles, flows, guards and workspace assets.",
       "category": "agent",
-      "author": "chumingjun",
-      "homepage": "https://github.com/chumingjun/dsh-harness-one#readme",
+      "author": "leo",
+      "homepage": "https://github.com/LaoLiang-agent/HarnessKit#readme",
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 667,
-      "integrity": "sha512-5TNkdhPgp8W0BIbzLu/PFDNM7M3nXv1O5iaQUn32YGTbb7nu7QLkIhhJncaQR8JE24l750BU+UwJuNa32Q32AA==",
-      "publishedAt": "2026-11-20T04:12:31.650Z",
+      "downloads": 2418,
+      "integrity": "sha512-mVOMsBSHEbVL/2XHu1CazYb7EnRUOI2FgzGEASjE5pMP1xrNldrv3Oc0TJL6XXhTEBY98kTQXUV58svrUc1Evw==",
+      "publishedAt": "2026-11-29T07:11:15.083Z",
       "riskFlags": [
-        "no-provenance",
         "new-package"
       ]
     },
@@ -15380,7 +15339,7 @@
       "id": "npm:dsh-harness-toolbox",
       "name": "dsh-harness-toolbox",
       "packageName": "dsh-harness-toolbox",
-      "version": "3.5.0",
+      "version": "3.8.1",
       "description": "A DeepSeek Harness workbench built around five-tier context compaction: the optical context vial above the composer, one adaptive palette that follows the host light/dark theme, global and workspace rules editing, project memory for multi-session agents (",
       "category": "agent",
       "author": "Homer",
@@ -15389,8 +15348,8 @@
       "installable": true,
       "license": "GPL-3.0-only",
       "downloads": 5216,
-      "integrity": "sha512-ZSnMhtQZhSelNAOWBROX+vGyAJjBRk4lOZ4IQ5iVT5b0X9WpU7irh02/2D/qNaRzOTwb5fLLIN951pymIbowIw==",
-      "publishedAt": "2026-11-28T20:27:11.922Z",
+      "integrity": "sha512-vFETz5GFg2AU619N1f8nnYR0TzO86fDSMAMVaPbF+9itAKTUYMxRB78om4XyrJpnm9yrlHj9fbXbW26qogx5/g==",
+      "publishedAt": "2026-11-28T23:41:28.423Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -15447,7 +15406,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 4104,
+      "downloads": 811,
       "integrity": "sha512-rnNTCAD8NdI7j5lvX+C+dqI5f6mBJABGSukHl9XOmSdrlFWOzkfSaqW5EPWy/0F1YIQwYTNeZOamfB/h8SVUhw==",
       "publishedAt": "2026-11-22T06:30:50.280Z",
       "riskFlags": [
@@ -15775,7 +15734,7 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 21682,
+      "downloads": 21506,
       "integrity": "sha512-hY5TWp16YZWe/TRG71iy6Q6jQFZgzF7KD6MfD4zWMMNMMmgExQtbmee2glbcD+9HQ4GxXJjfQskxs7K6Fn0zDA==",
       "publishedAt": "2026-11-25T01:47:27.535Z",
       "riskFlags": [
@@ -16195,6 +16154,26 @@
       ]
     },
     {
+      "id": "npm:dsh-kbar",
+      "name": "dsh-kbar",
+      "packageName": "dsh-kbar",
+      "version": "0.7.1",
+      "description": "Command palette for DeepSeek Harness (DSH): Ctrl+Shift+P searches sessions, models, plugins, skills and slash commands.",
+      "category": "model",
+      "author": "adengou",
+      "homepage": "https://github.com/adengou/dsh-kbar",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 751,
+      "integrity": "sha512-zohpL4sV2LpS0Pa9jJT47JoWL3bBqbFI4ZUcEUznJH0xIze/9zPAxQkvsGvPVPN5EuW+6Ml2bBNk8XcGDsSFbQ==",
+      "publishedAt": "2026-11-21T03:17:54.976Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:dsh-key-managment",
       "name": "dsh-key-managment",
       "packageName": "dsh-key-managment",
@@ -16383,8 +16362,7 @@
       "integrity": "sha512-3BFp+iZc6jZvOQxBm/xcEeNmOpA8W4x981XR6b19l2NfGK/SM9Ls+usWyiYt8c3rdiNiDnXqM7kyzFASqI/xxA==",
       "publishedAt": "2026-10-30T04:59:38.734Z",
       "riskFlags": [
-        "no-provenance",
-        "new-package"
+        "no-provenance"
       ]
     },
     {
@@ -16471,7 +16449,7 @@
       "id": "npm:dsh-ldvh",
       "name": "dsh-ldvh",
       "packageName": "dsh-ldvh",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "description": "LD Vibe Harness（LDVH） 是一个深度绑定 DSH 的 AI 协作与治理框架，核心价值：对齐 Vibe、协调 Coding。\n\n对齐 Vibe：让人与 AI 对项目的由来、现状、去向形成一致的认识。\n协调 Coding：借助宿主调度资源，明晰权责、记录火花、确立规范、构建报告、积累经验、发现摩擦，让项目进展更稳定、执行更顺利。",
       "category": "other",
       "author": "dingminhua",
@@ -16480,8 +16458,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 3339,
-      "integrity": "sha512-u1bfy2g/TN8JYNexaJLzTiOskjcThJa34OnAzrCSSsNEshulZjXCbxfNfF/DOhQyD9AOcc4zkxSwagBY1wgwSA==",
-      "publishedAt": "2026-11-28T18:19:27.558Z",
+      "integrity": "sha512-W55ve08IXVA8niAsYTSWawTpkyR0h973tTfYdDySAfLfIPbPzRI4pkWcj7a0ezqz95oOEX0dmyHE5ycqzb8+kg==",
+      "publishedAt": "2026-11-28T20:59:47.387Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -16606,7 +16584,7 @@
       "id": "npm:dsh-life-pipline",
       "name": "dsh-life-pipline",
       "packageName": "dsh-life-pipline",
-      "version": "1.0.4",
+      "version": "1.0.6",
       "description": "All-in-one Life Pipline installer: Life Core and seven independently switchable pipelines.",
       "category": "other",
       "author": "kaczev",
@@ -16614,9 +16592,9 @@
       "source": "npm",
       "installable": true,
       "license": "AGPL-3.0-or-later",
-      "downloads": 1718,
-      "integrity": "sha512-cU3C5xJwQxgtX43iJIAoeW2n4QtOSK5aCwCkefcrdHhVK3njaEhL1e8Ineo7o85aoaVEJfCOg+ALzP0zhnaPzw==",
-      "publishedAt": "2026-11-28T15:40:18.901Z",
+      "downloads": 1573,
+      "integrity": "sha512-NxdVGs+woOU5kUq+YIyn7t42r8UI71WuC4cp4c7Ua5tSSmQlv7DqDBRgZuKbzJ9mNtEZyD7GZ54lafpVEN0Raw==",
+      "publishedAt": "2026-11-29T07:46:09.876Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -16914,6 +16892,25 @@
       ]
     },
     {
+      "id": "npm:dsh-loadout",
+      "name": "dsh-loadout",
+      "packageName": "dsh-loadout",
+      "version": "0.13.2",
+      "description": "Loadout for DeepSeek Harness: group tools into kits, keep only the current kit's tools visible in each conversation, and manage everything from a settings panel.",
+      "category": "tool",
+      "author": "JungleYXu",
+      "homepage": "https://github.com/JungleYXu/dsh-loadout#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 298,
+      "integrity": "sha512-V0Se1nT7jTR70CuOlwli9obQaVbQAxZH+05wr/zlVkd7g0HkNpYElH1uBwXjNs24y7DqZTpYzbugvHXva55Ncg==",
+      "publishedAt": "2026-11-14T12:58:18.750Z",
+      "riskFlags": [
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:dsh-local-ai",
       "name": "dsh-local-ai",
       "packageName": "dsh-local-ai",
@@ -17141,7 +17138,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 7432,
+      "downloads": 7261,
       "integrity": "sha512-OhQqUjtObbzz8/I1ZHVudxwdnD38eptBXym7LUWgDfkKY/XBwHOLLYW6PLrBiSMNBKPWsOsrGOU8usz0AfVy3Q==",
       "publishedAt": "2026-11-28T01:32:19.616Z",
       "riskFlags": [
@@ -17247,6 +17244,26 @@
       ]
     },
     {
+      "id": "npm:dsh-manju-pix",
+      "name": "dsh-manju-pix",
+      "packageName": "dsh-manju-pix",
+      "version": "0.3.9",
+      "description": "DeepSeek Harness 插件：把漫剧 / 短剧创作工作台装进侧栏，自带 Next.js 运行时、双向同步明暗主题，无需外部 4600 服务。",
+      "category": "other",
+      "author": "dshmanju",
+      "homepage": "https://cnb.cool/feigeaigc/dsh-manju-desk",
+      "source": "npm",
+      "installable": true,
+      "license": "SEE LICENSE IN LICENSE",
+      "downloads": 2895,
+      "integrity": "sha512-BMkv3SVTxJdcDGoxwdIKSEDTXYbR8HNPBn9S4EGl3vsHB+oeHY1OqI1VmAU18r3zyBtjMxjoqQYaMCZYcEsjwQ==",
+      "publishedAt": "2026-11-28T11:41:21.347Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:dsh-markdown-studio",
       "name": "dsh-markdown-studio",
       "packageName": "dsh-markdown-studio",
@@ -17277,7 +17294,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 5820,
+      "downloads": 5982,
       "integrity": "sha512-D9PBE2ZKDOuig2BSxdpwY4A1FMvX9kb9QIOdyLtWOshnfwFv4vxE6ovPOaJScLjysz7J2JiLUuEZMGD/tX47cg==",
       "publishedAt": "2026-11-28T16:24:26.747Z",
       "riskFlags": [
@@ -17355,7 +17372,7 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 526,
+      "downloads": 602,
       "integrity": "sha512-lgLBTdAsIYXVFUxWPhrajON2qtBS+N5K9nOFSaXtFUQMXm0+5dvgk1DjMJGME2Qs8kdOZyJd30KuEPa8mdNUkA==",
       "publishedAt": "2026-11-22T03:53:59.351Z",
       "riskFlags": [
@@ -17374,7 +17391,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1698,
+      "downloads": 1574,
       "integrity": "sha512-XQjjdyEqhTiFoaUN5KG5bXkYwAFwUdq10K+v1KMczuRUi4ErUbOZVp8gZ4Zp7P6up5N6DXrKa/SBX0oMtUemKg==",
       "publishedAt": "2026-11-01T04:22:37.102Z",
       "riskFlags": [
@@ -17426,7 +17443,7 @@
       "id": "npm:dsh-mcp-connector",
       "name": "dsh-mcp-connector",
       "packageName": "dsh-mcp-connector",
-      "version": "0.2.123",
+      "version": "0.2.124",
       "description": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio.",
       "category": "agent",
       "author": "GitHub Actions",
@@ -17434,9 +17451,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 12410,
-      "integrity": "sha512-TH1t+QAKz9l0+entjLWa14ON9qIIO7FXrqkFHyV7mFPP4o0q/txSyqUUeMwIJ1jJ2AimUB+7mqC9fr+biq/fuw==",
-      "publishedAt": "2026-11-28T15:56:17.761Z",
+      "downloads": 12305,
+      "integrity": "sha512-X1iGCW9KeKAjd8Pb1sAP4pGhOBJTaLkn3mlnrsWFRdIHUafDyO6Dv4Av83Jb8QZD7VxhcKs2PjgqWmiRTn1aPg==",
+      "publishedAt": "2026-11-29T07:23:32.859Z",
       "riskFlags": [
         "new-package"
       ]
@@ -17538,25 +17555,6 @@
       "riskFlags": [
         "no-provenance",
         "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-mech-workbench",
-      "name": "dsh-mech-workbench",
-      "packageName": "dsh-mech-workbench",
-      "version": "0.3.1",
-      "description": "工科题解工作台：泛用读图（任意学科题图/图表/表格）、回读自检、通用求解（符号+数值）、通用可视化（单一引擎 + 学科预设）与独立视觉校核。",
-      "category": "other",
-      "author": "insideyou",
-      "homepage": "https://github.com/insideyou-0501/dsh-mech-workbench#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 565,
-      "integrity": "sha512-smHvNHHmpVRvbP0Co+EvQJr1rX4ljbbPtBpHvg8EIuXVtkPrkybtLOcz0t88VnjZEXLRlpMDwP7DPWJBuuhw7Q==",
-      "publishedAt": "2026-10-25T06:24:29.274Z",
-      "riskFlags": [
-        "no-provenance"
       ]
     },
     {
@@ -17825,7 +17823,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1034,
+      "downloads": 506,
       "integrity": "sha512-xxrwnib1GHjvqDNewi6FPIXCoQbo9hYAOu1yXA0sLCKs3UxPTRB9pRrEJjIQyHKdmoK3IlftQIrFECxfpT4iCA==",
       "publishedAt": "2026-11-15T02:43:42.213Z",
       "riskFlags": [
@@ -17934,7 +17932,7 @@
       "id": "npm:dsh-meru-preset",
       "name": "dsh-meru-preset",
       "packageName": "dsh-meru-preset",
-      "version": "1.1.37",
+      "version": "1.3.1",
       "description": "这份文件随插件走，装好之后**先读它**。",
       "category": "agent",
       "author": "merusu",
@@ -17942,9 +17940,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 2463,
-      "integrity": "sha512-PoB5ePygcagPGApRa22NyldxWVqyjFYcFeuefzhrfm6wRqdx9Qqeyddc1YhubOv9ubbGfkiRIasc3hS+h39i8w==",
-      "publishedAt": "2026-11-28T20:08:22.949Z",
+      "downloads": 4214,
+      "integrity": "sha512-s9IdbiUJeBJ1BZLuUbELC/FS96Bb4CnDLjwAAA/fJKGP4hb6vs1/IqQz68YLrGcrEuiQDaZYGonEgIlWBeLgjw==",
+      "publishedAt": "2026-11-29T06:05:03.207Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -18160,7 +18158,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 40408,
+      "downloads": 37479,
       "integrity": "sha512-+Qe/1MNb75Vy9TKiq3ARNQPkP1chjHho2fIDVpOlTqxDZJd5dyct/ZQQ8BImt8j+cJso058ydIC5k5SFPitlyA==",
       "publishedAt": "2026-11-26T18:38:26.621Z",
       "riskFlags": [
@@ -18219,7 +18217,7 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 8364,
+      "downloads": 8495,
       "integrity": "sha512-CvflKKtIWL6miKT1xKBtjSOC58tMKwk/lL295d6KVyeVoHFO9oyFo/14ep+Y1exQCG5yGCmrBvosfAfE2cx9Cg==",
       "publishedAt": "2026-11-28T08:47:27.324Z",
       "riskFlags": [
@@ -18269,7 +18267,7 @@
       "id": "npm:dsh-mobile-plugin",
       "name": "dsh-mobile-plugin",
       "packageName": "dsh-mobile-plugin",
-      "version": "0.5.139",
+      "version": "0.5.141",
       "description": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)",
       "category": "tool",
       "author": "GitHub Actions",
@@ -18278,8 +18276,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 281332,
-      "integrity": "sha512-yuHhC1Bxer8U1K1E2Tp/EECZ09Id9oCCC6oZJW9Hbs0ON4+EJ6Q+rhpsOEZSb+Ry9GGg38ZIEgqvJI5aHSK8xw==",
-      "publishedAt": "2026-11-28T19:13:48.511Z",
+      "integrity": "sha512-lPfZ+LfP7esbIirj3h0Toa2OdaA1fa1oWSXLnSjT3jHSz4MBvngbLLy7G4ozeSU6kvthEZ8+wQtcvY/wXdjh7A==",
+      "publishedAt": "2026-11-29T04:07:36.506Z",
       "riskFlags": [
         "new-package"
       ]
@@ -18923,7 +18921,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 10024,
+      "downloads": 9991,
       "integrity": "sha512-entL+KlxbSJ9HvXVFJGJe+cBoGMRFfC6V3ifkhcNL2YllaF5KroLl6Andn6OGcf5uFBMhWhgv+ed8sr4vFpbHQ==",
       "publishedAt": "2026-11-28T15:49:19.869Z",
       "riskFlags": [
@@ -19026,26 +19024,6 @@
       "downloads": 2259,
       "integrity": "sha512-/TfI3+dz4HKqanedKDIA1oWcQsG2XveKtdLc4Ur8TrisUqaqaWEYmUbDoOBaar6lMFrmhWdG/b3ez+wfyxVsFQ==",
       "publishedAt": "2026-11-24T11:15:45.720Z",
-      "riskFlags": [
-        "no-provenance",
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-nvidia-models-panel",
-      "name": "dsh-nvidia-models-panel",
-      "packageName": "dsh-nvidia-models-panel",
-      "version": "1.3.38",
-      "description": "Nvidia 模型面板 — 检测 NVIDIA NIM 可用模型、逐个真实试调用验证、面板内保存 API Key，一键配置进 DeepSeek Harness 设置",
-      "category": "model",
-      "author": "windxxf",
-      "homepage": "https://github.com/windxxf/dsh-nvidia-models-panel#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 2714,
-      "integrity": "sha512-WXO4j0z/4h+4qZMSzMpvSgQsY1RcRv2rwsTKSfQXuCNE0Xycc3v3te9q/LhfGMc9OtGa72K8rmopRnQ56sZoQg==",
-      "publishedAt": "2026-11-26T01:25:51.782Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -19549,7 +19527,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 31948,
+      "downloads": 33117,
       "integrity": "sha512-eXt0l1FJbOfDkIFHRRZO3A83gwwcG0uSLEZ8h6607STmQp4Vu6WDoLaEZvxX0ge5AV55Lu9RkdrrufkQzR6EYw==",
       "publishedAt": "2026-11-27T08:02:19.338Z",
       "riskFlags": [
@@ -19725,7 +19703,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 10611,
+      "downloads": 11622,
       "integrity": "sha512-Zm/q4crwkSSsOQ3jdgABRRqj0dC0PIdHe38h2QuPuG+6BW10KmoP0tTMRKOsodqJ199MFiiFAVr4ch/rTEsPfA==",
       "publishedAt": "2026-11-28T08:25:34.146Z",
       "riskFlags": [
@@ -19776,7 +19754,7 @@
       "id": "npm:dsh-pdf-jump",
       "name": "dsh-pdf-jump",
       "packageName": "dsh-pdf-jump",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "description": "在 DSH 侧栏里看本地 PDF：跳到任意一页，整本连着看。",
       "category": "other",
       "author": "taoziliyouchong",
@@ -19784,9 +19762,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 955,
-      "integrity": "sha512-RqnOihK5mNRmxNpeTYymlhWy2DJnfIuTsYV8QsJcCELeDz+FOlfbauvLOriguLtA7VtyheU61zVYt4WrqrnlDg==",
-      "publishedAt": "2026-11-28T05:35:08.199Z",
+      "downloads": 1007,
+      "integrity": "sha512-+EGj1xg8ceDFM3Oe7/QqhQ3YpE6FACkEvkiU6XgmXmzxWAg1Dcl8OfCH7OwpCVvzzoF25TA/IeqE3k36xw/Ozw==",
+      "publishedAt": "2026-11-29T07:51:55.740Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -19999,7 +19977,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 3366,
+      "downloads": 2432,
       "integrity": "sha512-/ApApIVblw9XZqht5tX5s6xKTqgpD6L2qAe4oPkAu+wJ22aiOOoTd78zFhXsniCCPPAXResp3OqAjuItVJ3tZw==",
       "publishedAt": "2026-11-04T08:54:04.516Z",
       "riskFlags": [
@@ -20039,7 +20017,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 47510,
+      "downloads": 45140,
       "integrity": "sha512-ytcaepOCPPolB2cP09zJ3IBGCtDoVkUgfhyKXxw3q6igw8oMFYw8IKqU+PqKQegCRjTb0Yrt8yv19Eq7yC59FA==",
       "publishedAt": "2026-11-14T12:31:15.561Z",
       "riskFlags": [
@@ -20287,7 +20265,7 @@
       "id": "npm:dsh-plc-decode",
       "name": "dsh-plc-decode",
       "packageName": "dsh-plc-decode",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "description": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表。",
       "category": "other",
       "author": "taoziliyouchong",
@@ -20295,9 +20273,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 679,
-      "integrity": "sha512-h6eLHZEbIEr+4ms942mj0c78JkOGygEmzdbMse8DPOm+y7NYnmL6nFBbxFy1+PDUvSLknFgGxHKEYLgjw2CW6g==",
-      "publishedAt": "2026-11-25T08:56:56.803Z",
+      "downloads": 726,
+      "integrity": "sha512-HORKOLcSZ9vR6tuB+bVlh7iNBwSV/qOGGuHoOwSse0ShrNysD6vO2um1L85+JHS5p8Mv4efe2s6gmQJps/W/Qg==",
+      "publishedAt": "2026-11-29T07:51:27.132Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -20346,17 +20324,17 @@
       "id": "npm:dsh-plugin-catalog",
       "name": "catalog",
       "packageName": "dsh-plugin-catalog",
-      "version": "2026.1128.28846",
-      "description": "The DeepSeek Harness plugin catalog (13580 entries) · DeepSeek Harness 插件目录",
+      "version": "2026.1129.29323",
+      "description": "The DeepSeek Harness plugin catalog (13753 entries) · DeepSeek Harness 插件目录",
       "category": "other",
       "author": "GitHub Actions",
       "homepage": "https://awesome-dsh-plugin.com",
       "source": "npm",
       "installable": false,
       "license": "CC0-1.0",
-      "downloads": 85984,
-      "integrity": "sha512-8dDWwlwzED7YeW/EF6xkuagdQvK3jT3vjn/W1z7KU6T55AQN0SK13tc5IfVDPNKwJ18HbKjzaMypRpU0JLDJ5A==",
-      "publishedAt": "2026-11-28T06:36:20.326Z",
+      "downloads": 81409,
+      "integrity": "sha512-5dgWOGAU5XE4oGH02CRV2f+8sE0qkQzuCNTl1Sttp2uWf/F0FSXDLnxOkM+dOx/1+hhpVp/ijz73nydZK33QVQ==",
+      "publishedAt": "2026-11-29T06:54:52.610Z",
       "riskFlags": [
         "new-package"
       ]
@@ -20384,7 +20362,7 @@
       "id": "npm:dsh-plugin-chuhai",
       "name": "chuhai",
       "packageName": "dsh-plugin-chuhai",
-      "version": "0.3.7",
+      "version": "0.3.9",
       "description": "自媒体出海 for DeepSeek Harness — 说一句「自媒体出海」，DSH 从零带你做到海外平台：写作人格、内容源、知识库、出文章、公众号走通，再到 X 开蓝 V、用上 Grok Bot。前半段的书随插件带着，能单独用；iLang DSH 工具包的第一个官方插件。",
       "category": "other",
       "author": "adsorgcn",
@@ -20392,9 +20370,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1069,
-      "integrity": "sha512-FIb8A9UJAESTsepU3xll3mdfsgSmDEdy2qim23u59HYFIEtJ6UUxRlAVhVVKdUG1wAFId9L1DDv6oZ/jJ7fbAg==",
-      "publishedAt": "2026-11-26T06:32:24.581Z",
+      "downloads": 624,
+      "integrity": "sha512-nJ6DnG+EziQn8v0mv+JN1EgTZwejWHE6GxY4ShLRRa8uj7Bch5acM77QaE+16bySNSfRhCASWDqSFog4q2Y4og==",
+      "publishedAt": "2026-11-29T04:40:16.870Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -20727,7 +20705,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 8900,
+      "downloads": 2504,
       "integrity": "sha512-HyHK73H+EE+PKqfhQW+Ikk5YFAFD4CzoItPjelrqs8RvtlQkwdkdhNvf8INtxoRJVLKnpwgT4/05TMdYZXBb6Q==",
       "publishedAt": "2026-11-19T04:17:37.230Z",
       "riskFlags": [
@@ -20738,7 +20716,7 @@
       "id": "npm:dsh-plugin-image-workbench",
       "name": "image-workbench",
       "packageName": "dsh-plugin-image-workbench",
-      "version": "1.1.130",
+      "version": "1.1.133",
       "description": "Bluxe手绘工坊 · 生图工作台（图文 / 摄影）：DSH 侧栏图像生成工作台，默认使用内置本地账号池，亦支持任意 OpenAI 兼容接口（Base URL / API Key / 模型）；可自定义工作台名称与图片存储目录。",
       "category": "model",
       "author": "Bluxe",
@@ -20746,9 +20724,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1636,
-      "integrity": "sha512-APF5atXzDPgb0pxahHCv+RtJrVFI+b+4kkUQB06fnpVYZgBMOurLvF8fUjw8fW4MXdFgocVY+/iMcgoyM5pQ1A==",
-      "publishedAt": "2026-11-28T17:27:44.528Z",
+      "downloads": 3257,
+      "integrity": "sha512-NCCuLlglOhoz1j8ozgUHdcx67As+ih1lfVkLT9ecAZXKwXJdPWPQIacexp7eJKSE5PKq0f4esq1unisRGVOYvA==",
+      "publishedAt": "2026-11-29T06:54:52.473Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -21441,6 +21419,26 @@
       ]
     },
     {
+      "id": "npm:dsh-plugin-trim",
+      "name": "trim",
+      "packageName": "dsh-plugin-trim",
+      "version": "0.5.11",
+      "description": "Audit DSH plugin token cost and compatibility conflicts, then apply a reversible trim plan",
+      "category": "other",
+      "author": "Starlit-Sky-code",
+      "homepage": "https://github.com/Starlit-Sky-code/dsh-plugin-trim/tree/main/packages/plugin-trim#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "AGPL-3.0-only",
+      "downloads": 4415,
+      "integrity": "sha512-29TyFHJKKTOZmok8lNF2dwZRpzdhJpAzAwJOZzoR8VrO0yK7j7ATKV0U6Uz8VDBGC3fAZg1DeDlWDnLIS02/bQ==",
+      "publishedAt": "2026-11-29T01:26:51.053Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:dsh-plugin-update",
       "name": "update",
       "packageName": "dsh-plugin-update",
@@ -21463,17 +21461,17 @@
       "id": "npm:dsh-plugin-updates",
       "name": "updates",
       "packageName": "dsh-plugin-updates",
-      "version": "2026.1128.28846",
-      "description": "Per-plugin update notes for the DeepSeek Harness plugin catalog (13579 entries) · 插件更新说明数据",
+      "version": "2026.1129.29323",
+      "description": "Per-plugin update notes for the DeepSeek Harness plugin catalog (13753 entries) · 插件更新说明数据",
       "category": "other",
       "author": "GitHub Actions",
       "homepage": "https://awesome-dsh-plugin.com",
       "source": "npm",
       "installable": false,
       "license": "CC0-1.0",
-      "downloads": 10271,
-      "integrity": "sha512-nB1yRONbzcAKWZtIGDAMa3OgCIFVeQnmEr0hNni0c4LVGocvKHDMui5zra/4E4qxm2vIQX2I0b7VXaND47qpEw==",
-      "publishedAt": "2026-11-28T06:55:06.890Z",
+      "downloads": 9949,
+      "integrity": "sha512-VdHAoz6lXJ4Qj6h69H7IphsBovKrU7Qz6za0zfE1nrYPvyNQd8LObhQDxf6bxk9WQqghIxSbrHb0qWFek4ndPw==",
+      "publishedAt": "2026-11-29T06:54:30.613Z",
       "riskFlags": [
         "new-package"
       ]
@@ -21558,10 +21556,30 @@
       ]
     },
     {
+      "id": "npm:dsh-plugin-wechat-agent",
+      "name": "wechat-agent",
+      "packageName": "dsh-plugin-wechat-agent",
+      "version": "0.2.0-preview.11",
+      "description": "DeepSeek Harness 微信 Agent：统一拟人助手、自然聊天、持久记忆、按需看图、定时提醒与联网搜索",
+      "category": "agent",
+      "author": "libz123456",
+      "homepage": "https://github.com/Bozheng-Li/dsh-Wechat-Agent#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "AGPL-3.0-or-later",
+      "downloads": 328,
+      "integrity": "sha512-lLxJI/WP0fq0lhtwL92ZwM8h2DOF6oynvNS/3TGeWHhPsccmfCIF/qp2CR7H+mkOANT374uCO9w9lzI4MOqQnQ==",
+      "publishedAt": "2026-11-12T10:07:59.515Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:dsh-plugin-weixin",
       "name": "weixin",
       "packageName": "dsh-plugin-weixin",
-      "version": "1.5.14",
+      "version": "1.5.15",
       "description": "Weixin (personal WeChat, iLink Bot API) channel plugin for DeepSeek Harness — command a DSH agent from WeChat, with images, files and voice-note transcription.",
       "category": "agent",
       "author": "panqing0313",
@@ -21569,9 +21587,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1774,
-      "integrity": "sha512-DKN8VXvfDR+HM4/0sX0Oh/pr0/E1e6OZ1LEex91kJf50Q0fWfHpbsdJO/U/VCogAOyYXmLiJzyLa0Imydnm7Xw==",
-      "publishedAt": "2026-11-23T11:16:59.550Z",
+      "downloads": 2222,
+      "integrity": "sha512-QRhUCN0Kip3DyjXZHQVT6CGT2Cffxk5aVftxUqIPuKygZ5o9bcgjwRnDaDX7Ni2jFmc5+DrKHR5+dJDB+MYg/Q==",
+      "publishedAt": "2026-11-29T07:20:34.902Z",
       "riskFlags": [
         "new-package"
       ]
@@ -21855,7 +21873,7 @@
       "id": "npm:dsh-preset-doctor",
       "name": "dsh-preset-doctor",
       "packageName": "dsh-preset-doctor",
-      "version": "0.9.6",
+      "version": "0.9.7",
       "description": "Preset doctor for DeepSeek Harness: auto-detects broken agent presets (legacy format, renamed packages, stale config keys) and mechanically repairs them to the current 0.1.7+ syntax, with backup, atomic writes and idempotence. Also validates preset prompt",
       "category": "agent",
       "author": "drscrewdriver",
@@ -21863,9 +21881,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 9448,
-      "integrity": "sha512-fnQsl7Kvf7yfUWBflwCLRDXoAhT2/0UyWZZElS2hr1oJaBZ21FP6owgRdyJPEeZxL/AoZKUVhapnx5XRVZN+IQ==",
-      "publishedAt": "2026-11-19T15:35:50.031Z",
+      "downloads": 8308,
+      "integrity": "sha512-3sNR2PsMOk4OjNu0K9sBFcJh9RTyxANnQAPXMi9StlPxuYOSD4KHu6WALokYDCBWQC6tkCvTxOLoKyAwVbtNXQ==",
+      "publishedAt": "2026-11-29T06:45:32.228Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -21964,26 +21982,6 @@
       "integrity": "sha512-WBi4QE20zfet6fjBUvyx/ZeTFAbR8CiqHLHDxXqFv+zUVRvuPSETvs14QsHrp57ozVMrVxowmhnFv8ux5Q870Q==",
       "publishedAt": "2026-11-26T14:31:15.479Z",
       "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-project-room",
-      "name": "dsh-project-room",
-      "packageName": "dsh-project-room",
-      "version": "0.2.14",
-      "description": "Project rooms for DeepSeek Harness: group sessions into projects, see per-project runtime, and open a room with a shared board, task list, todo queue and message delivery to member sessions.",
-      "category": "agent",
-      "author": "yat-2",
-      "homepage": "https://github.com/Genesi599/dsh-plugins/tree/main/plugins/project-room",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 638,
-      "integrity": "sha512-BCgKnXvNJQnLMBUzzKiHNsJTmgCjRZBBfoiXtnaxxYYnQ9uFeuqggmLMG4Iu+asO5KDAAOTN35bC0rlDencnQw==",
-      "publishedAt": "2026-11-15T08:05:50.464Z",
-      "riskFlags": [
-        "no-provenance",
         "new-package"
       ]
     },
@@ -22107,6 +22105,25 @@
       ]
     },
     {
+      "id": "npm:dsh-prompt-translation",
+      "name": "dsh-prompt-translation",
+      "packageName": "dsh-prompt-translation",
+      "version": "0.2.2",
+      "description": "Prompt, reasoning and response translation for DeepSeek Harness",
+      "category": "other",
+      "author": "Fla1337",
+      "homepage": "https://github.com/EPCN-fla/dsh-prompt-translation#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 542,
+      "integrity": "sha512-Ir22LU31uTxCou0OzWt/370dzCOo+1GPm4wq1Z8MuulUKTOpPkl79c5iU9ycywv3vMB4Oe05/dVX8Phbq4Kemw==",
+      "publishedAt": "2026-11-19T15:04:22.054Z",
+      "riskFlags": [
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:dsh-provider-doctor",
       "name": "dsh-provider-doctor",
       "packageName": "dsh-provider-doctor",
@@ -22177,7 +22194,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1375,
+      "downloads": 1202,
       "integrity": "sha512-LbWZ61TWp4g+LuOM1rw1kQbf0I7HhQuLe6TcilNXrIKViYJJnizcGEuac7uc1OQq6vvKrxRgaEaeGMFDaFiqAQ==",
       "publishedAt": "2026-11-23T03:09:19.909Z",
       "riskFlags": [
@@ -22357,6 +22374,25 @@
       "riskFlags": [
         "no-provenance",
         "new-package"
+      ]
+    },
+    {
+      "id": "npm:dsh-qq-bridge",
+      "name": "dsh-qq-bridge",
+      "packageName": "dsh-qq-bridge",
+      "version": "0.1.3",
+      "description": "QQ official bot bridge plugin for DeepSeek Harness (port of pi-qq-bridge): bidirectional QQ (C2C + group chat) with isolated persistent agent sessions, commands, media pipeline and outbound file delivery.",
+      "category": "agent",
+      "author": "xmengxin",
+      "homepage": "https://github.com/xiaomengxinbb/dsh-qq-bridge#readme",
+      "source": "npm",
+      "installable": false,
+      "license": "Apache-2.0",
+      "downloads": 254,
+      "integrity": "sha512-niaSZNdjyMOZ38VC72eeQoZGI1m7CWtbHd/h4TsDMM4+pu1DAY1JU3LNraDBWkEw0rWflgJvhQQs1rvrhel2SQ==",
+      "publishedAt": "2026-08-18T08:45:38.954Z",
+      "riskFlags": [
+        "no-provenance"
       ]
     },
     {
@@ -22577,7 +22613,7 @@
       "id": "npm:dsh-qwenwork-connect",
       "name": "dsh-qwenwork-connect",
       "packageName": "dsh-qwenwork-connect",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "description": "千问办公（QwenWork）的 DSH 原生模型提供方：Device Flow 登录、直连官方网关、原生 LlmAdapter（零本地回环代理），支持国内版 .cn 与国际版 .ai 双站点",
       "category": "model",
       "author": "AaIchhe",
@@ -22585,9 +22621,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1150,
-      "integrity": "sha512-hDSGhTp5KfgZgWAF91YZiRo5WBS4CHhOuQiLX4BO/+66rMxrEwC4YZQTDUyni9Hv6rh/nS7CM7hqVwBOdD8ehg==",
-      "publishedAt": "2026-11-28T08:58:48.411Z",
+      "downloads": 2090,
+      "integrity": "sha512-qrSiHmQTTPqDv44BRJbq2lYznUW1HSw7HCtiWSG0HjkwoBP9NPlNk0giMIj5RBMHufQedDcKB0HRu8JLgYEC5w==",
+      "publishedAt": "2026-11-29T07:49:59.275Z",
       "riskFlags": [
         "new-package"
       ]
@@ -22701,7 +22737,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 700,
+      "downloads": 431,
       "integrity": "sha512-4apIVtouP84aRLn9rAt1DV6GvycNuy1i3f1lwqtVTEJJUUoh2FEJzHexi0pUUTFSV4acmMC6OmMaqI5DJpr0Wg==",
       "publishedAt": "2026-11-15T03:12:20.600Z",
       "riskFlags": [
@@ -22891,7 +22927,7 @@
       "id": "npm:dsh-reminder-notify",
       "name": "dsh-reminder-notify",
       "packageName": "dsh-reminder-notify",
-      "version": "0.38.0",
+      "version": "0.38.1",
       "description": "DSH 桌面提醒插件：把「完成/需要决定」提醒变成 notify_user 工具（浮动卡片 + 提示音，不抢焦点，纯 PowerShell 源码宿主，仓库零 exe）",
       "category": "tool",
       "author": "Jiangshuaiye1203",
@@ -22899,9 +22935,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 10736,
-      "integrity": "sha512-I9ysrmDiguu3vaq1K9Ml2fMQbZESCd/5cOGsKdZ/TF8OsfS3BwcoI+8LJStQdcfVnmvgxFy5jdk6tNVUcoM8CQ==",
-      "publishedAt": "2026-11-24T23:22:18.498Z",
+      "downloads": 8215,
+      "integrity": "sha512-dDx85bZUq5Gm5SbBKQgfICnVX0pgGQS1f1uoSV/vaY2rhqn/QQyBDz2gj+P2kDrQLvEOMBVFQ5RxuFDXWFDNYQ==",
+      "publishedAt": "2026-11-29T04:58:27.659Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -22911,7 +22947,7 @@
       "id": "npm:dsh-remote",
       "name": "dsh-remote",
       "packageName": "dsh-remote",
-      "version": "1.6.0",
+      "version": "1.6.3",
       "description": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.",
       "category": "agent",
       "author": "flymysql",
@@ -22919,9 +22955,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 137028,
-      "integrity": "sha512-1MgGCpzZqxFfQN6rMIuFpZiNgybmBVU/3bel4n1X6Ee5zxGYoF8aW4dnwvxnEN800TehSzjkO2xLaEIvyEax5g==",
-      "publishedAt": "2026-11-28T13:33:34.369Z",
+      "downloads": 148499,
+      "integrity": "sha512-+oMZcTDVGJZoKj1d4LZj/Ho6Yf2FKiGYxnUog6cNhcdyntXETa7KZezyLWaBU0JbwGWT1xVo9Qp2U6NWyHiQ4A==",
+      "publishedAt": "2026-11-29T07:47:27.353Z",
       "riskFlags": [
         "new-package"
       ]
@@ -23177,8 +23213,7 @@
       "integrity": "sha512-OQQ1ZwELO0JDhe2H1oF/lJEKg0vy4ZXQ/2xfLS9619bRZ4n5DSbHVyOj1QIbacM9HeCD/PyyxjTGKOyRnmSTnA==",
       "publishedAt": "2026-10-30T01:03:12.978Z",
       "riskFlags": [
-        "no-provenance",
-        "new-package"
+        "no-provenance"
       ]
     },
     {
@@ -23193,7 +23228,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1548,
+      "downloads": 773,
       "integrity": "sha512-0GSYm5GbfAVBHgS1vi3bhh1Gps8jZnUterhLHcdaNUlbYJUnPeQhLBlnfXIvK6oyGfyqTSSsRzqnY/VH+YA5+w==",
       "publishedAt": "2026-11-22T06:30:42.055Z",
       "riskFlags": [
@@ -23324,7 +23359,7 @@
       "id": "npm:dsh-rofm",
       "name": "dsh-rofm",
       "packageName": "dsh-rofm",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "description": "DSH 长期记忆插件：上下文超过阈值时把最早的一段对话归档进 memory/ 回忆文件夹（v1.4.1 起每次归档至少压到 releaseTargetPercent 以下），之后按关键词（双向匹配）、确定性优先级 α（FAIR-DRI）与可选时间/事件/地点/人物/时间标签约束自动回忆；v1.5.0 起支持四类标签硬过滤、多事件、自适应配额 20、多子句逐题作答与「你说过」助手原话召回。 · DSH long-term memory: archives the earliest context into",
       "category": "tool",
       "author": "dsh-rofm contributors",
@@ -23333,8 +23368,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 345,
-      "integrity": "sha512-mLFvG6YLlGMKunBSiPrFc2HWqyV7ypffAIQNyXKSn4F3nZmVXXvhouqim0uEPPX4qO3txX8XNmhfhASmdUCeow==",
-      "publishedAt": "2026-11-28T19:08:26.755Z",
+      "integrity": "sha512-XESu/bLWWcC919StwG6x6teqYi+aWEr3/EoQuqNab0EjrDKOyan/36CuGBnwlbz0F6tqJrawysZRKxFG8l5D9Q==",
+      "publishedAt": "2026-11-29T01:03:55.431Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -23573,45 +23608,6 @@
       "riskFlags": []
     },
     {
-      "id": "npm:dsh-scroll-boost",
-      "name": "dsh-scroll-boost",
-      "packageName": "dsh-scroll-boost",
-      "version": "0.8.0",
-      "description": "Client-side scroll performance booster for the DeepSeek Harness web GUI: DSH-aware surface detection, offscreen row skipping with real height truth, step-level chunking for long PTC reasoning groups and block-level chunking elsewhere, compositor hints, id",
-      "category": "other",
-      "author": "twfu-wcy",
-      "homepage": "https://github.com/TWFU-wcy/dsh-scroll-boost#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 833,
-      "integrity": "sha512-9lJmzHsb0T+BYs1CZl/BVsqkIveyl0PF9SoNS40/zUAur916sC1zsrqGBGeu0DEy8WJY/T0TlT3TCcnDhC+G0w==",
-      "publishedAt": "2026-11-15T05:39:06.322Z",
-      "riskFlags": [
-        "no-provenance",
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-search-contrl",
-      "name": "dsh-search-contrl",
-      "packageName": "dsh-search-contrl",
-      "version": "3.0.5",
-      "description": "DSH-Search-Contrl: a DSH skill/plugin for scoped web search and Chinese reports on any topic. No default topic: it asks first, then picks sources from a topic preset table. Settings GUI for custom report titles, search sources, topics, creator links, post",
-      "category": "ui",
-      "author": "ysyXH-0827",
-      "homepage": "https://github.com/ysyXH-0827/dsh-search-contrl#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 679,
-      "integrity": "sha512-0/SUqxDpg+SqUxYaHVmI9L5cjHZ/A2fZabZsl8+XRAayTlTJLSdct7L3qQyUs6wzvxGNnsp+nq8FoCuDGzieEg==",
-      "publishedAt": "2026-11-15T02:28:19.101Z",
-      "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
       "id": "npm:dsh-see-now",
       "name": "dsh-see-now",
       "packageName": "dsh-see-now",
@@ -23654,7 +23650,7 @@
       "id": "npm:dsh-selfnote",
       "name": "dsh-selfnote",
       "packageName": "dsh-selfnote",
-      "version": "0.16.10",
+      "version": "0.16.11",
       "description": "Self-narrative memory for DeepSeek Harness: the model writes notes to itself, which persist across sessions and are injected back. | 人格库：模型写给自己看的话，跨会话保留并每回合注入。",
       "category": "agent",
       "author": "xyzOvO",
@@ -23663,8 +23659,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 772,
-      "integrity": "sha512-Z1Hnl7jhEG0GaL+LJeqH0P25IN9jrSIOaMCZG3hdgS35Iv1mxxQNsN7RQh6fkHf0wTCQHGsHzSs2FXi9g/DE1w==",
-      "publishedAt": "2026-11-28T14:00:18.016Z",
+      "integrity": "sha512-4WmqjHwxTZYG8rln3X8LGprEiZauQOGeC+WY14qQ1HfiTNAPGU7y2KgplZd7/24uTlqh4wqSViCZgXtVffeoBw==",
+      "publishedAt": "2026-11-29T00:19:11.513Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -24151,7 +24147,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 496,
+      "downloads": 701,
       "integrity": "sha512-tWkNtwifKebx42ze0GY6Cv2M1gK5kCy7ZlZ1lli3QRSlRVU4H5uFNPCUN3NtbSxQSgrZi79tjCkkO/PKNGVOBw==",
       "publishedAt": "2026-11-22T04:32:42.980Z",
       "riskFlags": [
@@ -24417,7 +24413,7 @@
       "id": "npm:dsh-skill-mcp-market",
       "name": "dsh-skill-mcp-market",
       "packageName": "dsh-skill-mcp-market",
-      "version": "0.5.192",
+      "version": "0.5.197",
       "description": "DSH 技能市场与 MCP 连接器市场：浏览实时技能源，一键安装 SKILL.md 技能与 MCP 连接器，装完即刻可用、无需重启。SKILL & MCP marketplace for DeepSeek Harness — browse live sources, install skills and MCP connectors, effective immediately.",
       "category": "integration",
       "author": "GitHub Actions",
@@ -24425,9 +24421,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 14633,
-      "integrity": "sha512-itTH9Q0S02gpM7tNcFB28SvKaELuCk0Bd1dMLF1uJPJukDinpwNqERXtJdHoZzY55EowMV+QwrBqjq815x+E6g==",
-      "publishedAt": "2026-11-28T19:57:17.567Z",
+      "downloads": 14407,
+      "integrity": "sha512-Sj6KsbTdcjAs6724muAHVX/NVQAoqV3wMbrily7CDZXdtnaD1MSrt6pSsy3mfMIdKAcpF/5ICl+dcgHOIQvowg==",
+      "publishedAt": "2026-11-29T07:48:24.906Z",
       "riskFlags": [
         "new-package"
       ]
@@ -25064,7 +25060,7 @@
       "id": "npm:dsh-sub2api",
       "name": "dsh-sub2api",
       "packageName": "dsh-sub2api",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "description": "Psapi (sub.pscly.cc) provider for DeepSeek Harness: zero-friction signup, auto-provisioned API key, upstream model sync, balance and recharge",
       "category": "model",
       "author": "pscly",
@@ -25073,8 +25069,8 @@
       "installable": true,
       "license": "GPL-3.0-only",
       "downloads": 618,
-      "integrity": "sha512-yYhdJ0jGp8gYB1FQ0PaaQ3+L6rhqk5oE2qldGMCGytm97IN76hxch+Oxa0YModlCyLh/d6Fj8qnQspirhkAiLQ==",
-      "publishedAt": "2026-11-28T16:49:52.050Z",
+      "integrity": "sha512-+5h8vuH7nJpPtf28dKpDL1v2RIKXnKMgSDn49deMAYdekAVbfVWjwJHJdCwlHsSBixHp6hmG47BNq0tm9ZOfxw==",
+      "publishedAt": "2026-11-29T05:29:22.720Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -25358,7 +25354,7 @@
       "id": "npm:dsh-talk-map",
       "name": "dsh-talk-map",
       "packageName": "dsh-talk-map",
-      "version": "0.8.25",
+      "version": "0.8.26",
       "description": "Visual conversation map for DeepSeek Harness: an infinite whiteboard where every session is a card — drag to arrange, double-click to start a chat in place, draw an edge to fork a new session with injected context. Built for ADHD-friendly spatial memory.",
       "category": "tool",
       "author": "da0.mine",
@@ -25367,8 +25363,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 13677,
-      "integrity": "sha512-vvne+9amboiZjIGPlghyEkWi1DAIAPJelfxbrADRhZld1G/6/am+4pK5A0UI2vrMWIb+wn3xNx2CHPR4/VSasA==",
-      "publishedAt": "2026-11-28T10:16:16.509Z",
+      "integrity": "sha512-O5P9NCQuTReT4/go++UxQWblEdUpx8tagxResq2aNpB07eGIsQ7J+uLbJzbeKm3sekaVbrla6eoC4xQVSJQP3w==",
+      "publishedAt": "2026-11-29T05:23:53.574Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -25455,7 +25451,7 @@
       "id": "npm:dsh-taskbridge",
       "name": "dsh-taskbridge",
       "packageName": "dsh-taskbridge",
-      "version": "1.9.4",
+      "version": "1.9.5",
       "description": "Let Codex and Antigravity focus on planning and review while DeepSeek Harness runs heavy coding and test loops in isolated Git worktrees — save 26%–52% flagship effective tokens with silent long waits, per-call approvals, and safe auto-sync back (Claude C",
       "category": "model",
       "author": "ranranyya",
@@ -25463,9 +25459,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1606,
-      "integrity": "sha512-at1/lAn1migySe4zrM1v4xYxfaqfcCFM6N+Szmhsa8lwOaHr+8SH1D3TW1YMSibblA/bWMA21c+ILrU0SIdcBw==",
-      "publishedAt": "2026-11-27T13:11:52.834Z",
+      "downloads": 1691,
+      "integrity": "sha512-TJcRqUFOSiv2J1ooJ8xnts/SeYhaaMzj1e2f3qI6xE7sCe5yBS5oO1xEzcIEjTyIwZ8SL25NydtAW7uCvsRS3g==",
+      "publishedAt": "2026-11-29T03:15:36.325Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -25503,7 +25499,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 879,
+      "downloads": 627,
       "integrity": "sha512-QT/7mnExs/II8x6WuZTk9JGOPIHpFEKmOe/ARaJPExKgqC8oUwvebeBAaIJ8QaRdw/u0HjcuxfSJkW9sn/qRfA==",
       "publishedAt": "2026-11-15T03:12:42.415Z",
       "riskFlags": [
@@ -25546,25 +25542,6 @@
       "downloads": 1427,
       "integrity": "sha512-uPpLp3mwx0iuM3sC5qrbCHwtDdipZyTQPeiwoDhER5vuR6LYgo2f+2w8+sZeMb9hTvdmf++kvz1XzZ1bjy/3FQ==",
       "publishedAt": "2026-11-27T06:49:54.885Z",
-      "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-team-limits",
-      "name": "dsh-team-limits",
-      "packageName": "dsh-team-limits",
-      "version": "2.2.0",
-      "description": "Set the Agent Team task limit and whether new sessions start with teams on.",
-      "category": "agent",
-      "author": "SpaceRelay",
-      "homepage": "https://github.com/SpaceRelay/dsh-subagent-control/tree/main/team-limits#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 1442,
-      "integrity": "sha512-nW0Ybom570HMdbxpu+r+ErqNY+NHWFrkESTH2uXkgOHpUMt9duyNwU2XZ6ikTT7Q7OD76riX67af9TPqzQxcnw==",
-      "publishedAt": "2026-11-22T04:00:50.684Z",
       "riskFlags": [
         "new-package"
       ]
@@ -25644,6 +25621,25 @@
       "publishedAt": "2026-11-27T13:39:21.847Z",
       "riskFlags": [
         "new-package"
+      ]
+    },
+    {
+      "id": "npm:dsh-theme-firefly",
+      "name": "dsh-theme-firefly",
+      "packageName": "dsh-theme-firefly",
+      "version": "0.1.3",
+      "description": "崩坏：星穹铁道 · 流萤主题 —— 立绘壁纸背景 + 萤火绿霓虹配色 + 开屏变身动画",
+      "category": "ui",
+      "author": "Liu-ZA-81",
+      "homepage": "https://github.com/Liu-ZA-81/dsh-theme-firefly#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 413,
+      "integrity": "sha512-t1oICmD/ouk5K5swRLN/UUxHjcbnTkyLceF8DX92Z/s1ylpNlHGlGcTfqkmQJrS+zfMY1WDakdlnl95Nu13H4A==",
+      "publishedAt": "2026-08-27T18:45:14.915Z",
+      "riskFlags": [
+        "no-provenance"
       ]
     },
     {
@@ -25815,7 +25811,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 21945,
+      "downloads": 22518,
       "integrity": "sha512-POEKUXXfBENP5gM3Y9yQSbC6Z3avYXbQ42GA87Glmwk2C7NvZMc9WohJK3p8HllqpfRZIDljKZ15bZtJCzWrVw==",
       "publishedAt": "2026-11-28T09:06:34.204Z",
       "riskFlags": [
@@ -25925,7 +25921,7 @@
       "id": "npm:dsh-token-monitor",
       "name": "dsh-token-monitor",
       "packageName": "dsh-token-monitor",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "DSH 会话头部大模型余量监控插件：当前模型额度徽标 + 全部提供方详情弹层 + 用量统计页签",
       "category": "model",
       "author": "licyer",
@@ -25933,9 +25929,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 995,
-      "integrity": "sha512-lY6cgZKqXCUc9gnXI5byhPowGZbXo7E5rGzpOzfxiOL2klnkDo5FEJ06t+YSxFDbKQrw0RysGh4VAvA6Tt0bIg==",
-      "publishedAt": "2026-11-20T10:04:39.080Z",
+      "downloads": 746,
+      "integrity": "sha512-lhx9LH8tAzmpfu+PrhxunfIXCuVV2ifu3P/Q9xmXMDYsImm6pM6Xniz2avC1FlELpYLMH4gjcRR3ICv3nM1LNw==",
+      "publishedAt": "2026-11-29T05:45:41.507Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -26089,7 +26085,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1330,
+      "downloads": 859,
       "integrity": "sha512-9w1hs+1ZTjZNBWpCaCG6pk04Oww036fa8cjCXwv2dGZPC8WnGoxY09VCFDcEqFj9FRZATsKu5v3jWUZINTQNCQ==",
       "publishedAt": "2026-11-15T03:12:19.598Z",
       "riskFlags": [
@@ -26140,7 +26136,7 @@
       "id": "npm:dsh-tower",
       "name": "dsh-tower",
       "packageName": "dsh-tower",
-      "version": "2.9.9",
+      "version": "2.9.10",
       "description": "DSH-native Tower: mission planning, worktree isolation, review-gated merges, and a human-owned Tower mode.",
       "category": "agent",
       "author": "Loui Finn",
@@ -26148,9 +26144,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 852,
-      "integrity": "sha512-eE7wuBTPyFYI0RXCY2JLKtLc58zltzikIGgr660jpqbf565TwQ3227yBdsJFgK1LZl1SmdnY053n/U0MXA5ibw==",
-      "publishedAt": "2026-11-27T15:28:13.095Z",
+      "downloads": 997,
+      "integrity": "sha512-pDStkjr+GKMAtABtKIvIDBdoCk916Ka47Q0ajuQ/ggpRNlWNv3TlLtC+28zR3aP0lGqA74LjUW3d+vVRPh4YaQ==",
+      "publishedAt": "2026-11-29T03:37:59.199Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -26206,7 +26202,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 645,
+      "downloads": 462,
       "integrity": "sha512-3x8Jmxih/x2I91e3Scr7nuFT2nUc3CetmZKjX5T+dhjkg5SKFw34YynoIKN+L1z1NhXfB1RZiSdZpIECSh/Smw==",
       "publishedAt": "2026-11-21T22:19:50.294Z",
       "riskFlags": [
@@ -26246,7 +26242,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 9210,
+      "downloads": 8931,
       "integrity": "sha512-In8kx311I9Z+/VveVwbuEuDdILRGVTZ8NUx4VAuAn7C0pfId+z263kJ0MacGWTMHKFk+2iyyIWFPSOsXXUFA6w==",
       "publishedAt": "2026-11-27T15:11:40.549Z",
       "riskFlags": [
@@ -26384,7 +26380,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1177,
+      "downloads": 1705,
       "integrity": "sha512-xTPHeYbSkaXP/vOFYMzO+J7fm7FXqEBVuGFxiQaT61Rbjt3XAqLAOV3hJqi5eHhLjtUtwXuQwNuhyO3Uq3bJKA==",
       "publishedAt": "2026-11-22T05:16:40.344Z",
       "riskFlags": [
@@ -26423,7 +26419,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 17989,
+      "downloads": 20073,
       "integrity": "sha512-mV5zI25GQoHiUr+t63iq0N+XM2YPKT9lYp7fivMJKSZiXwAaBU+EW7D3KL+DAS2oDWfxOcPXHZne/10E8fjd+Q==",
       "publishedAt": "2026-11-28T15:09:02.230Z",
       "riskFlags": [
@@ -26442,7 +26438,7 @@
       "source": "npm",
       "installable": true,
       "license": "Apache-2.0",
-      "downloads": 19754,
+      "downloads": 20234,
       "integrity": "sha512-6hN8sI6OxZQf/I6E7sO5ivGtd1Y8H8UwhwpSx1HBKPmftiGuUOsecwGyGz3xx+xoQK4Wr0DKZuRIdRoAnaiYnQ==",
       "publishedAt": "2026-11-26T13:54:05.772Z",
       "riskFlags": [
@@ -26702,6 +26698,25 @@
       "publishedAt": "2026-09-12T17:29:52.297Z",
       "riskFlags": [
         "no-provenance"
+      ]
+    },
+    {
+      "id": "npm:dsh-video-insight",
+      "name": "dsh-video-insight",
+      "packageName": "dsh-video-insight",
+      "version": "0.12.4",
+      "description": "在 DeepSeek Harness 里快速分析视频：左侧栏「视频解析」面板，粘贴 YouTube / 哔哩哔哩链接，自动抓字幕并生成总结、章节、要点、原文与追问；无字幕时可用本机 Whisper / SenseVoice 转写兜底（音频不出本机），纯无声视频还能用画面文字识别（OCR）或视觉模型描述画面；右栏有 AI 思维导图；追问是基于转写稿的 RAG 问答（回答带「依据」时间戳）；分析结果按视频缓存，历史记录可回看。",
+      "category": "other",
+      "author": "Jerry",
+      "homepage": "https://github.com/Azerz/dsh-video-insight#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 1082,
+      "integrity": "sha512-8Jgxr8sCmc+sDTIuBPKIj4DpQJh81lsJFFEhzcY9FYbCPfTTywkLxCTcOytV8imEEcSM8Ax2Z8cfdpkh+KNQRw==",
+      "publishedAt": "2026-11-22T07:11:54.786Z",
+      "riskFlags": [
+        "new-package"
       ]
     },
     {
@@ -27256,7 +27271,7 @@
       "id": "npm:dsh-wechat-studio",
       "name": "dsh-wechat-studio",
       "packageName": "dsh-wechat-studio",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "description": "DeepSeek Harness 插件「公众号成稿台」：写稿、按段改稿、朱雀报告质检、公众号排版预览和一键复制。",
       "category": "other",
       "author": "GitHub Actions",
@@ -27264,9 +27279,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 3001,
-      "integrity": "sha512-rROTx6Ll5Kvn736kXr1oBrJITQzguFOM47IU3Pb3toZ8fG7l9fbyOmMfJ91Is10YoPFvIIk9SL/0ptubjNv7Dg==",
-      "publishedAt": "2026-11-27T04:02:55.879Z",
+      "downloads": 2358,
+      "integrity": "sha512-AVDaTlFXLItL1Wrtq3kSlGVeh3CMSrQ1aeqmyTSeJMLY8sa54aEkxj/c3SQVHT6UxOzvK1XT+EJCChOFna1QyA==",
+      "publishedAt": "2026-11-29T06:02:41.297Z",
       "riskFlags": [
         "new-package"
       ]
@@ -27417,7 +27432,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 2225,
+      "downloads": 1771,
       "integrity": "sha512-tnrURD18IjNRKcTi7RvXY58jScQP+XJrrYrbPnbVCfq9xoS15CAfzKaoAs/qGDbkTvLzAF4l8/M42FbuGEGsZQ==",
       "publishedAt": "2026-11-08T05:15:59.569Z",
       "riskFlags": [
@@ -27474,7 +27489,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 33627,
+      "downloads": 32779,
       "integrity": "sha512-aGDUfd3b2Abv4PoUn1KtnlasOIkoqgvIOR2+rAIEPDOt1qlHB7emlTq+4zdyoV5ZiicS+tkugPk86GyVUoDggQ==",
       "publishedAt": "2026-10-11T12:27:12.426Z",
       "riskFlags": [
@@ -27563,7 +27578,7 @@
       "id": "npm:dsh-windows-mcp",
       "name": "dsh-windows-mcp",
       "packageName": "dsh-windows-mcp",
-      "version": "0.2.13",
+      "version": "0.2.14",
       "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
       "category": "ui",
       "author": "dsh-windows-mcp contributors",
@@ -27571,9 +27586,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 122222,
-      "integrity": "sha512-QMO9ncZ+vLoZGBXr+ZZkI+d31Hr+bgkDIQkL4j0WVNTazG7ak7fOisYitnq+5SGUwa0NJSiWI/Lb+pq2I/hy1Q==",
-      "publishedAt": "2026-11-26T12:35:37.083Z",
+      "downloads": 18092,
+      "integrity": "sha512-02YQMLLBHy8R4XPXMgqelcGl0FcttH/HuUtUF8nHe/6koP9H1e5sSodVNWgjb27bWZ0fkLTiycOHOmp/Rtal7Q==",
+      "publishedAt": "2026-11-29T05:27:33.653Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -27591,7 +27606,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 13866,
+      "downloads": 16226,
       "integrity": "sha512-h/R+vNfoUjNSUI9g4ZOMJFWbqPC+70PAW1aSvIXwYP1liSwumDpqBfK2jy2Cg5xA5GfN3i4hDAjfK8/NdOAJrA==",
       "publishedAt": "2026-11-24T04:59:02.972Z",
       "riskFlags": [
@@ -28155,7 +28170,7 @@
       "id": "npm:dsh-youtulh-workbench",
       "name": "dsh-youtulh-workbench",
       "packageName": "dsh-youtulh-workbench",
-      "version": "0.16.13",
+      "version": "0.16.19",
       "description": "Youtulh 工作台：给线上带小班的老师用的推流工具。回私信、做内容、看数据，产出全部写成本地文件（Word / CSV）。",
       "category": "other",
       "author": "youtulh",
@@ -28163,9 +28178,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 43185,
-      "integrity": "sha512-zIcUP4WBOOF8OCc8ygrZTDJDFaeHrljamb57eeDhnMwXlcXqes7qY3pGrz1BdQnwlnSwGXRZ9yl4y+tKFgz3+g==",
-      "publishedAt": "2026-11-28T18:02:34.631Z",
+      "downloads": 47247,
+      "integrity": "sha512-X4DpZVfmZdWD0zGk3PDvAxXI5xtIuC1eSl5MHxrOWyZ1tdD9EozZEZniUYQncy9Y42x2U0ppxCfU04Vdj9kpwg==",
+      "publishedAt": "2026-11-29T06:07:51.161Z",
       "riskFlags": [
         "new-package"
       ]
@@ -28232,17 +28247,17 @@
       "id": "npm:dsh-zen-remote",
       "name": "dsh-zen-remote",
       "packageName": "dsh-zen-remote",
-      "version": "2.5.6",
+      "version": "2.5.7",
       "description": "一个插件、三种角色：主服务端把 DeepSeek Harness 变成手机能安全访问的 PWA（移动端界面、配对码网关、Web Push），并把选定会话共享给已配对的桌面端；子客户端在另一台 DSH 桌面端的侧边栏里远程使用这些会话；节点端凭一条 zr-net:// 邀请链接加入自建虚拟网络，多台电脑自动双向发现并互通会话。One DSH plugin, three roles: the host turns DeepSeek Harness into a phone-reachable PWA (mob",
       "category": "agent",
       "author": "GitHub Actions",
-      "homepage": "https://github.com/KyoMio/dsh-zen-remote",
+      "homepage": "https://zen-remote.com",
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 2210,
-      "integrity": "sha512-Zkwnd4hWyqTe3VNKWdunML/u2TYe73xJN6Bdmre3HgYVLyROzCxpd0tF3t8OZNVSyZ5VH5OsW5s7RGvjsX6J/Q==",
-      "publishedAt": "2026-11-24T14:51:51.609Z",
+      "downloads": 2269,
+      "integrity": "sha512-S73IWVHVequdwm1ImCIWFFXAmKk/C5BIz/s00o9jsge9jjVWujexUe4cmjwcdVuQ/+nkHVxcXDlrdSFtTVHwgA==",
+      "publishedAt": "2026-11-29T06:43:05.083Z",
       "riskFlags": [
         "new-package"
       ]
@@ -28270,7 +28285,7 @@
       "id": "npm:dsh-zhuoer-theme",
       "name": "dsh-zhuoer-theme",
       "packageName": "dsh-zhuoer-theme",
-      "version": "0.7.1",
+      "version": "0.7.3",
       "description": "卓尔主题（DSH Zhu'er Theme）：12 套内置配色 + 自定义主题编辑器（取色 / AI 生成 / 风格预设），纯本地 token 注入",
       "category": "ui",
       "author": "GitHub Actions",
@@ -28279,8 +28294,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 5531,
-      "integrity": "sha512-xiIeU1QHB4bc3IsJF6Gdvcv59W+aXZAGLZnSEG0AOgN5tGqm8QLZRwhkMrl+EvpKPL6eKl+/c2wCHE+Gc0Vu/g==",
-      "publishedAt": "2026-11-28T18:00:20.922Z",
+      "integrity": "sha512-NtTDNVkAnMi5r9vukaxHCUPPn8wFUg5bi16QOr3FkXegTJyXsvwtRCRpNO6UZZQSzksgrYUeRhUpUsF0MVecpQ==",
+      "publishedAt": "2026-11-29T03:44:34.258Z",
       "riskFlags": [
         "new-package"
       ]
@@ -28302,25 +28317,6 @@
       "publishedAt": "2026-11-28T13:58:23.503Z",
       "riskFlags": [
         "no-provenance",
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:dsh-zoo",
-      "name": "dsh-zoo",
-      "packageName": "dsh-zoo",
-      "version": "1.14.0",
-      "description": "局域网 DSH 宠物：互相看得见、互相串门、捎礼物，还能种地、偷菜、雇工和交易。 · LAN pets for DeepSeek Harness.",
-      "category": "other",
-      "author": "Diomchen",
-      "homepage": "https://github.com/Diomchen/dsh-zoo#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 514,
-      "integrity": "sha512-3pCPXxwdLW2hC91YGl3mQXjU9iUO9wZkjlpU7CrviXK2DDrD1AxqDlvJ/+MGI7F/5Ih5kC8B3gJke7QQB29TDw==",
-      "publishedAt": "2026-11-20T05:55:32.019Z",
-      "riskFlags": [
         "new-package"
       ]
     },
@@ -28485,7 +28481,7 @@
       "id": "npm:glitchless-dsh",
       "name": "glitchless-dsh",
       "packageName": "glitchless-dsh",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "description": "Let your agent understand your players. Glitchless for DeepSeek Harness: game observability tools over MCP (ranked findings, frame times, errors, where players quit, each game's own dashboard) and skills that add Glitchless to a game in Unity, Godot, Unre",
       "category": "agent",
       "author": "Glitchless",
@@ -28493,9 +28489,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 183,
-      "integrity": "sha512-cL39SVmeFbQWgvxVE8kHgssXq7xmYwEjgc5ffVOtCRA7F+C/SzvaHj0DzhycvCjsW4GtDrCW9l5nYI1dRGqS6Q==",
-      "publishedAt": "2026-11-26T23:57:40.214Z",
+      "downloads": 383,
+      "integrity": "sha512-xhVXAS2hUuWZxcVsAwNKK49XU+s5liLP2D+evUkI9VjQ5ezyxMdL779FpR7AQXGY1MofIqfhwUtP/L8bD/FYcQ==",
+      "publishedAt": "2026-11-28T21:38:48.681Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
@@ -28578,10 +28574,30 @@
       ]
     },
     {
+      "id": "npm:local-recall",
+      "name": "local-recall",
+      "packageName": "local-recall",
+      "version": "0.1.1",
+      "description": "跨对话提取：在其他对话里按关键词找问答并插入输入框（dsh-go 原生插件，纯本地只读）",
+      "category": "other",
+      "author": "polear234",
+      "homepage": "https://github.com/polear234/dsh-local-recall#readme",
+      "source": "npm",
+      "installable": true,
+      "license": "MIT",
+      "downloads": 2508,
+      "integrity": "sha512-VbLgi/GtSsAsY5xAElewML2UA3VBn3GRaSlJcqYuAyI0zvv9StJrG+UXfbXoh9bACt2QUVjNEEht4v4phDs4Ug==",
+      "publishedAt": "2026-11-15T03:14:17.566Z",
+      "riskFlags": [
+        "no-provenance",
+        "new-package"
+      ]
+    },
+    {
       "id": "npm:memcue-dsh",
       "name": "memcue-dsh",
       "packageName": "memcue-dsh",
-      "version": "0.41.1",
+      "version": "0.41.2",
       "description": "memcue long-term memory for DeepSeek Harness (dsh): the model searches and writes its facts itself",
       "category": "model",
       "author": "GitHub Actions",
@@ -28590,8 +28606,8 @@
       "installable": true,
       "license": "MIT",
       "downloads": 1704,
-      "integrity": "sha512-FSL+lhs4sBZGf/vNDZNUMfjZAZQ8j6qUzRTYEx9gtTIiJgmyoZcHTiHuE94XqJh7iYXtFlFjOsxV9uQXABzBKA==",
-      "publishedAt": "2026-11-28T14:40:07.629Z",
+      "integrity": "sha512-N9PYfcg5GXA/+2ca7wa8kPHtKqfRHgql9jasz2d8r5RmHkJMoCV8x29qidpvDBSEys5ttLhj0sKZzglidSUYfg==",
+      "publishedAt": "2026-11-28T21:32:10.526Z",
       "riskFlags": [
         "new-package"
       ]
@@ -28865,7 +28881,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1361,
+      "downloads": 1203,
       "integrity": "sha512-IZD4p4ABfZSoYR/DZdZtiES8+18Ws6afkvPO5gbTdaQm3XiY6MoJa6+XRzMCancdUEUKR+kqF2bDtb4n4181zQ==",
       "publishedAt": "2026-10-31T21:40:23.360Z",
       "riskFlags": [
@@ -29019,7 +29035,7 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 1301,
+      "downloads": 2794,
       "integrity": "sha512-YhNQJFS2FJS8q9oKg3DXZGJe6I9N0CFZZojfhRzeyI4Zedms35m4SXEh57aMgAlfBEDwv1SaPOYg6kwCX6dF9A==",
       "publishedAt": "2026-11-28T15:43:14.942Z",
       "riskFlags": [
@@ -29043,8 +29059,7 @@
       "integrity": "sha512-Uaa2tR68bkciNq9t3BSc3z2p0CwqZAn4gPA+0B9eAFiZTHAe5uV7X3zTq57behr0IL3di2RtM6I9iSM7NJim8Q==",
       "publishedAt": "2026-10-30T01:04:45.998Z",
       "riskFlags": [
-        "no-provenance",
-        "new-package"
+        "no-provenance"
       ]
     },
     {
@@ -29091,7 +29106,7 @@
       "id": "npm:saibo-kanban",
       "name": "saibo-kanban",
       "packageName": "saibo-kanban",
-      "version": "0.8.4",
+      "version": "0.8.5",
       "description": "AI 与人共用的活看板：草稿进收件箱、人做分拣、字段级修订可回滚，零 token 纠错。",
       "category": "agent",
       "author": "GitHub Actions",
@@ -29099,30 +29114,10 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 5322,
-      "integrity": "sha512-eVQRfaASiH26PfDUZDoN36QRDvFvzCf81WjOoAjvKfgfDCNXVC7yXNDTiFdoy7USKgMgYziPnvctV79Eqq0igQ==",
-      "publishedAt": "2026-11-28T12:36:19.580Z",
+      "downloads": 5525,
+      "integrity": "sha512-Zy5AEov3BqCaq/+NepXHrmllGjTCHzKa7Z15rMFzgG/3gBOBL1bSGb4aoYQajgKfK2tKd9NVOmOLycFsAwTuMQ==",
+      "publishedAt": "2026-11-29T07:53:51.750Z",
       "riskFlags": [
-        "new-package"
-      ]
-    },
-    {
-      "id": "npm:sapbuddy-dsh",
-      "name": "sapbuddy-dsh",
-      "packageName": "sapbuddy-dsh",
-      "version": "0.1.7",
-      "description": "SapBuddy —— SAP ABAP AI 全能助手（DeepSeek Harness 插件）：41 个 SAP 工具 + 12 个技能 + SapBuddy preset + 连接设置页。一个包名装完。",
-      "category": "agent",
-      "author": "gxx950224",
-      "homepage": "https://github.com/gxx950224/sapbuddy-dsh#readme",
-      "source": "npm",
-      "installable": true,
-      "license": "MIT",
-      "downloads": 316,
-      "integrity": "sha512-ylztkqDzOZS9EeDIoRfx3YqF6EtNwmIEYaP6qupBrUIfgQpIG7lOGqUhSkmaYpR2lZpkmV4Z3YcYoSCuKEsLuA==",
-      "publishedAt": "2026-11-19T10:58:13.551Z",
-      "riskFlags": [
-        "no-provenance",
         "new-package"
       ]
     },
@@ -29149,7 +29144,7 @@
       "id": "npm:stratagate-dsh",
       "name": "stratagate-dsh",
       "packageName": "stratagate-dsh",
-      "version": "0.3.73",
+      "version": "0.3.75",
       "description": "Recent conversations stay vivid. Older ones fade into summaries, not oblivion. StrataGate gives DeepSeek Harness six-layer, time-decaying memory, while lasting events and relationships settle into a knowledge graph. Bring your memories from other AIs with",
       "category": "agent",
       "author": "GitHub Actions",
@@ -29157,9 +29152,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 4308,
-      "integrity": "sha512-miLO7x4zcH9jC2yuG9EvoQeaqalSTXcvs2arQpcNFnLyxfIugwM1NEzFsrVhfSOH8kWlUwe2HLG2UQ/R8Gyd8Q==",
-      "publishedAt": "2026-11-28T06:44:22.300Z",
+      "downloads": 4259,
+      "integrity": "sha512-VdUmCovIK79+WwWBQxOfRDwMPAoelEmey1T/JiPzwZtRx08fWuaMPT+xfoSqzzWYAxr+YP1B/Hom2IbGU2PZWQ==",
+      "publishedAt": "2026-11-29T07:20:34.126Z",
       "riskFlags": [
         "new-package"
       ]
@@ -29168,7 +29163,7 @@
       "id": "npm:universal-plugin-hub",
       "name": "universal-plugin-hub",
       "packageName": "universal-plugin-hub",
-      "version": "1.5.5",
+      "version": "1.6.0",
       "description": "在 DSH 中使用 Claude Code、Codex 等软件生态的插件，一站式管理插件、Skills 与 MCP。支持添加 Git 插件源和 marketplace、上传插件和 Skills、添加 MCP 服务器，自动扫描并开关本地 Skills，接入插件提供的子代理、MCP、Hooks 与 LSP。",
       "category": "agent",
       "author": "emperoru",
@@ -29176,9 +29171,9 @@
       "source": "npm",
       "installable": false,
       "license": "MIT",
-      "downloads": 1220,
-      "integrity": "sha512-0HadSYvKaxnB3gdOqYlY0diVwT/HtNZBvyyYIKuBX4rish0K5er1tMg2J0HwqSbb26qzHPPFVen0ET6FD1RXAQ==",
-      "publishedAt": "2026-11-22T06:37:24.939Z",
+      "downloads": 809,
+      "integrity": "sha512-ktGEqRIgEj0AJoDRZo3hGBj7h+dUTAy0mWQFtzuAnK1jSMeAZm7RgtR6SVyP41D4YsIK16A0NBOhrDlFxMxS0w==",
+      "publishedAt": "2026-11-29T07:00:24.799Z",
       "riskFlags": [
         "install-scripts",
         "no-provenance",
@@ -29266,7 +29261,7 @@
       "id": "npm:ygc-dsh-plugin-autoupdate",
       "name": "ygc-dsh-plugin-autoupdate",
       "packageName": "ygc-dsh-plugin-autoupdate",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "description": "DSH 插件自动更新器：定时检查已装插件的新版本，按每个插件定的策略决定什么时候装；装 / 升 / 卸全部交给宿主的插件管理，装完可按需重启，可回滚，也能一键从 npm 更新自己。",
       "category": "other",
       "author": "ygc",
@@ -29274,9 +29269,9 @@
       "source": "npm",
       "installable": true,
       "license": "MIT",
-      "downloads": 118,
-      "integrity": "sha512-nPAWgNpYnPF66E3LMDfSr8e+ZIGiN3qIU7RmpvKbLbp8TleNO1SoWMBet7zmlWaDGXIOibK0hfK7R1dxcf2yqA==",
-      "publishedAt": "2026-11-24T23:54:56.640Z",
+      "downloads": 1352,
+      "integrity": "sha512-8r16dtcGbrCNtFJLW4Os2dHuLIbke/mSjr9Njo3d1M+1jdppnvqNs1bBBZGha6P157ulSkKZi+LgQ2m3K6RRdA==",
+      "publishedAt": "2026-11-29T05:50:06.079Z",
       "riskFlags": [
         "no-provenance",
         "new-package"
